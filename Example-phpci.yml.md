@@ -1,12 +1,11 @@
 These are just some example yaml config files
 
 ```
+build_settings:
+    verbose: false
+    prefer_symlink: false
+
 setup:
-
-prebuild:
-  preferSymlink: true
-
-verbose: true
 
 test:
     php_unit:
