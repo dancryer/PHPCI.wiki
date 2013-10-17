@@ -1,31 +1,33 @@
 ### Contents:
 
-* Installing PHPCI
+#### Getting Started
+* [Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)
 * [Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)
-* **Plugins**
-    * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin)
-    * [Behat](/Block8/PHPCI/wiki/Behat-Plugin)
-    * [Campfire](/Block8/PHPCI/wiki/Campfire-Plugin)
-    * [Clean Build](/Block8/PHPCI/wiki/Clean-Build-Plugin)
-    * [Codeception](/Block8/PHPCI/wiki/Codeception-Plugin)
-    * [Composer](/Block8/PHPCI/wiki/Composer-Plugin)
-    * [Copy Build](/Block8/PHPCI/wiki/Copy-Build-Plugin)
-    * [Email](/Block8/PHPCI/wiki/Email-Plugin)
-    * [Env](/Block8/PHPCI/wiki/Env-Plugin)
-    * [Grunt](/Block8/PHPCI/wiki/Grunt-Plugin)
-    * [IRC](/Block8/PHPCI/wiki/IRC-Plugin)
-    * [Lint](/Block8/PHPCI/wiki/Lint-Plugin)
-    * [MySQL](/Block8/PHPCI/wiki/MySQL-Plugin)
-    * [Package Build](/Block8/PHPCI/wiki/Package-Build-Plugin)
-    * [PDepend](/Block8/PHPCI/wiki/PDepend-Plugin)
-    * [PostgreSQL](/Block8/PHPCI/wiki/PostgreSQL-Plugin)
-    * [Phing](/Block8/PHPCI/wiki/Phing-Plugin)
-    * [PHP Code Sniffer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Plugin)
-    * [PHP Copy/Paste Detector](/Block8/PHPCI/wiki/PHP-Copy-Paste-Detector-Plugin)
-    * [PHP Code Sniffer Fixer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Fixer-Plugin)
-    * [PHP Loc](/Block8/PHPCI/wiki/PHP-Loc-Plugin)
-    * [PHP Mess Detector](/Block8/PHPCI/wiki/PHP-Mess-Detector-Plugin)
-    * [PHP Parallel Lint](/Block8/PHPCI/wiki/PHP-Parallel-Lint-Plugin)
-    * [PHP Spec](/Block8/PHPCI/wiki/PHP-Spec-Plugin)
-    * [PHP Unit](/Block8/PHPCI/wiki/PHP-Unit-Plugin)
-    * [Shell](/Block8/PHPCI/wiki/Shell-Plugin)
+
+#### Plugins
+* [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin) - `atoum`
+* [Behat](/Block8/PHPCI/wiki/Behat-Plugin) - `behat`
+* [Campfire](/Block8/PHPCI/wiki/Campfire-Plugin) - `campfire`
+* [Clean Build](/Block8/PHPCI/wiki/Clean-Build-Plugin) - `clean_build`
+* [Codeception](/Block8/PHPCI/wiki/Codeception-Plugin) - `codeception`
+* [Composer](/Block8/PHPCI/wiki/Composer-Plugin) - `composer`
+* [Copy Build](/Block8/PHPCI/wiki/Copy-Build-Plugin) - `copy_build`
+* [Email](/Block8/PHPCI/wiki/Email-Plugin) - `email`
+* [Env](/Block8/PHPCI/wiki/Env-Plugin) - `env`
+* [Grunt](/Block8/PHPCI/wiki/Grunt-Plugin) - `grunt`
+* [IRC](/Block8/PHPCI/wiki/IRC-Plugin) - `irc`
+* [Lint](/Block8/PHPCI/wiki/Lint-Plugin) - `lint`
+* [MySQL](/Block8/PHPCI/wiki/MySQL-Plugin) - `mysql`
+* [Package Build](/Block8/PHPCI/wiki/Package-Build-Plugin) - `package_build`
+* [PDepend](/Block8/PHPCI/wiki/PDepend-Plugin) - `pdepend`
+* [PostgreSQL](/Block8/PHPCI/wiki/PostgreSQL-Plugin) - `pgsql`
+* [Phing](/Block8/PHPCI/wiki/Phing-Plugin) - `phing`
+* [PHP Code Sniffer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Plugin) - `php_code_sniffer`
+* [PHP Copy/Paste Detector](/Block8/PHPCI/wiki/PHP-Copy-Paste-Detector-Plugin) - `php_cpd`
+* [PHP Code Sniffer Fixer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Fixer-Plugin) - `php_cs_fixer`
+* [PHP Loc](/Block8/PHPCI/wiki/PHP-Loc-Plugin) - `php_loc`
+* [PHP Mess Detector](/Block8/PHPCI/wiki/PHP-Mess-Detector-Plugin) - `php_mess_detector`
+* [PHP Parallel Lint](/Block8/PHPCI/wiki/PHP-Parallel-Lint-Plugin) - `php_parallel_lint`
+* [PHP Spec](/Block8/PHPCI/wiki/PHP-Spec-Plugin) - `php_spec`
+* [PHP Unit](/Block8/PHPCI/wiki/PHP-Unit-Plugin) - `php_unit`
+* [Shell](/Block8/PHPCI/wiki/Shell-Plugin) - `shell`
