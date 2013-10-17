@@ -1,10 +1,16 @@
+####Pre-requisites:
+* PHP 5.3.3+
+* A web server. We prefer nginx.
+* A MySQL server to connect to (doesn't have to be on the same server.)
+* PHPCI needs to be able to run `exec()` and `shell_exec()`, so make sure these functions are not disabled
+* PHP must have OpenSSL support available and enabled.
+
+#### The installation process:
 * Step 1: `git clone https://github.com/Block8/PHPCI.git`
 * Step 2: `cd PHPCI`
 * Step 3: `composer install`
 * Step 4: `chmod +x ./console`
-
 * You can now choose to use either the web installer `/install.php` via your browser, or the console installer: `./console phpci:install`
-
 * Add a virtual host to your web server, pointing to the directory "public" where you cloned PHPCI into.
 * You'll need to set up rewrite rules to point all non-existant requests to PHPCI.
 
