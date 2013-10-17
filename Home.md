@@ -1,10 +1,9 @@
 
-
 ### Contents:
 
 * Installing PHPCI
-* Creating a phpci.yml file for your project
-* Plugins
+* Adding support for PHPCI to your projects
+* **Plugins**
     * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin)
     * [Behat](/Block8/PHPCI/wiki/Behat-Plugin)
     * [Campfire](/Block8/PHPCI/wiki/Campfire-Plugin)
