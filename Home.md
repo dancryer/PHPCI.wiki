@@ -1,8 +1,7 @@
-
 ### Contents:
 
 * Installing PHPCI
-* Adding support for PHPCI to your projects
+* [Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)
 * **Plugins**
     * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin)
     * [Behat](/Block8/PHPCI/wiki/Behat-Plugin)
