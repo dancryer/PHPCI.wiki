@@ -1,0 +1,35 @@
+* Step 1: `git clone https://github.com/Block8/PHPCI.git`
+* Step 2: `cd PHPCI`
+* Step 3: `composer install`
+* Step 4: `chmod +x ./console`
+
+* You can now choose to use either the web installer `/install.php` via your browser, or the console installer: `./console phpci:install`
+
+* Add a virtual host to your web server, pointing to the directory "public" where you cloned PHPCI into.
+* You'll need to set up rewrite rules to point all non-existant requests to PHPCI.
+
+**Apache Example (require mod_rewrite installed)**:
+
+```sh
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /path/to/phpci/public
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.php [L]
+</IfModule>
+```
+
+**Nginx Example**: 
+
+```
+location / {
+    try_files $uri $uri/ index.php
+}
+```
+
+Finally, you'll want to set up PHPCI to run as a regular cronjob, so run `crontab -e` and enter the following:
+
+    * * * * * /usr/bin/php /path/to/phpci/console phpci:run-builds
+    
+Obviously, make sure you change the `/path/to/phpci` to the directory in which you installed PHPCI, and update the PHP path if necessary.
