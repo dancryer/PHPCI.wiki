@@ -1,5 +1,3 @@
-# Phing Plugin
-
 This plugin allows you to use the Phing build system to build your project.
 
 ### Configuration options:
