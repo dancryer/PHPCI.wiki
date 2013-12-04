@@ -5,4 +5,4 @@ Runs PHP Mess Detector against your build. Records some key metrics, and also re
 * **suffixes** - Optional - An array of file extensions to check.
 * **ignore** - Optional - An array of files/paths to ignore, defaults to the build_settings ignore list.
 * **path** - Optional - Directory in which PHPMD should run.
-* **rules** - Optional - Array of rulesets that PHPMD should use when checking your build.
+* **rules** - Optional - Array of rulesets that PHPMD should use when checking your build or a string containing at least one slash, will be treated as path to PHPMD ruleset.
