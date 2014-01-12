@@ -34,7 +34,23 @@ location / {
 }
 ```
 
-Finally, you'll want to set up PHPCI to run as a regular cronjob, so run `crontab -e` and enter the following:
+**Built-in PHP Server Example**:
+
+You can use the built-in PHP server `php -S localhost:8080` by adding `public/routing.php`.
+
+```
+<?php
+
+if (file_exists(__DIR__ . '/' . $_SERVER['REQUEST_URI'])) {
+    return false; // serve the requested resource as-is.
+} else {
+    include_once 'index.php';
+}
+```
+
+**Finally** 
+
+You'll want to set up PHPCI to run as a regular cronjob, so run `crontab -e` and enter the following:
 
     * * * * * /usr/bin/php /path/to/phpci/console phpci:run-builds
     
