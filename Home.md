@@ -3,6 +3,7 @@
 #### Getting Started
 * [Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)
 * [Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)
+* [Setting up Logging](/Block8/PHPCI/wiki/Logging)
 
 #### Plugins
 * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin) - `atoum`
