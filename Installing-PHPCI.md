@@ -1,6 +1,7 @@
 ####Pre-requisites:
 * PHP 5.3.3+
 * A web server. We prefer nginx.
+* Git to clone this repository.
 * A MySQL server to connect to (doesn't have to be on the same server.)
 * PHPCI needs to be able to run `exec()` and `shell_exec()`, so make sure these functions are not disabled
 * PHP must have OpenSSL support available and enabled.
