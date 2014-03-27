@@ -9,7 +9,7 @@ Runs PHPUnit tests against your build.
 * **args** - Optional - Command line args (in string format) to pass to PHP Unit
 * **coverage** - Optional - Value for the `--coverage-html` command line flag.
 
-## Examples
+### Examples
 Specify config file and test directory:
 ```
 test:
