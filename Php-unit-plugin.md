@@ -8,3 +8,14 @@ Runs PHPUnit tests against your build.
 * **path** - Optional - In cases where tests files are in a sub path of the /tests path, allows this path to be set in the config.
 * **args** - Optional - Command line args (in string format) to pass to PHP Unit
 * **coverage** - Optional - Value for the `--coverage-html` command line flag.
+
+## Examples
+Specify config file and test directory:
+```
+test:
+    php_unit:
+        config:
+            - "path/to/phpunit.xml"
+        directory:
+            - "app/tests/"
+```
