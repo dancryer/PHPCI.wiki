@@ -8,3 +8,13 @@ Runs PHP Code Sniffer against your build.
 * **encoding** - Optional - The file encoding you wish to check for.
 * **path** - Optional - Path in which to run PHP Code Sniffer.
 * **ignore** - Optional - A list of files / paths to ignore, defaults to the build_settings ignore list.
+
+### Example
+Simple example where PHPCS will run on app directory, but ignore the views folder, and use PSR-1 and PSR-2 rules for validation:
+```
+    php_code_sniffer:
+        path: "app"
+        ignore:
+            - "app/views"
+        standard: "PSR1,PSR2"
+```
