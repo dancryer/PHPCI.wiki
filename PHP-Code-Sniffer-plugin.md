@@ -12,6 +12,7 @@ Runs PHP Code Sniffer against your build.
 ### Example
 Simple example where PHPCS will run on app directory, but ignore the views folder, and use PSR-1 and PSR-2 rules for validation:
 ```
+test:
     php_code_sniffer:
         path: "app"
         ignore:
