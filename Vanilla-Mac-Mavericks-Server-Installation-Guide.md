@@ -108,4 +108,16 @@ sudo ./console phpci:install
 sudo mv /Library/Server/Web/Data/Sites/PHPCI/public/install.php /Library/Server/Web/Data/Sites/PHPCI/public/install.old
   ``` 
 
-17. That should be it!
+17. If you are using git for any of your projects, you will likely get the following error:
+
+  ```
+Failed to clone remote git repository.
+  ```
+
+  To get around this, schedule a build in PHPCI, then run the build command manually:
+
+  ```
+sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
+  ```
+
+  This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server.
