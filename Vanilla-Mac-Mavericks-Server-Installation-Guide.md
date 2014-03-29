@@ -1,14 +1,25 @@
 It is possible, with just a little bit of tweaking, to get PHPCI running on a vanilla Mavericks Server installation.
 
-1. Install [mCrypt](http://topicdesk.com/downloads/mcrypt/mcrypt-download).
-2. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
+1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
 
   ```
 brew doctor
   ```
 
   to make sure everything is set up correctly.
-3. Install MySQL using Homebrew. In your Terminal type: 
+2. Install all requisites using Homebrew:
+
+  ```
+brew install php55
+  ```
+  Follow the instructions at the end of the install to get it configured on your system. Be sure to update the Apache and CLI settings. Be sure to [set your timezone in the new php.ini](http://stackoverflow.com/questions/16765158/date-it-is-not-safe-to-rely-on-the-systems-timezone-settings-in-codeigniter) file as well, as otherwise PHPCI will complain when running builds.
+3. Then install the modules and packages we need:
+
+  ```
+brew install php55-xdebug php55-mcrypt mongodb composer
+  ```
+
+4. Install MySQL using Homebrew. In your Terminal type: 
 
   ```
 brew install mysql
@@ -46,6 +57,7 @@ mysql -u phpci -p password
 
     If this doesn't work, you will need to troubleshoot this before proceeding.
 4. Now install PHPCI in the correct location. Be sure to substitute <username> with the local computer admin user that set up OS X Server (you will get chmod() permission errors when building if this is set incorrectly, may require some troubleshooting):
+
   ```
 cd /Library/Server/Web/Data/Sites
 sudo git clone https://github.com/Block8/PHPCI.git
@@ -58,17 +70,6 @@ sudo chmod 766 PHPCI/config.yml
 sudo chmod 766 composer.json
   ```
 
-5. Install [Composer](https://getcomposer.org/doc/00-intro.md) (continue in the same directory as you were in the previous step):
-
-  ```
-sudo curl -sS https://getcomposer.org/installer | sudo php
-sudo mv composer.phar composer
-sudo ./composer update
-sudo ./composer install
-sudo chmod +x composer
- ```
-
-  Be sure to leave it in the PHPCI root directory ([issue explanation](https://github.com/Block8/PHPCI/issues/303)).
 7. Next install Mavericks Server, if you haven't already, but do not turn Website services on just yet.
 8. Open Server App, and go to the first item, typically named after your computer.
   1. Change your Host name to the url you want your machine accessed by.
@@ -79,7 +80,12 @@ Step 9. Set the following items:
   1. Specify the root folder as '/Library/Server/Web/Data/Sites/PHPCI/public'
   2. Edit Advanced Settings and make sure that .htaccess overrides are turned on.
   3. Press OK.
-11. Back at the terminal, edit the appropriate vhosts file in '/Library/Server/Web/Config/apache2/sites/'. If you are using the default site on port 80, it will be called 0000_any_80_.conf. Example: 'sudo nano /Library/Server/Web/Config/apache2/sites/0000_any_80_.conf'.
+11. Back at the terminal, edit the appropriate vhosts file in '/Library/Server/Web/Config/apache2/sites/'. If you are using the default site on port 80, it will be called 0000_any_80_.conf. Example:
+
+  ```
+sudo nano /Library/Server/Web/Config/apache2/sites/0000_any_80_.conf
+  ```
+
 12. Make the following changes:
   1. Change the DocumentRoot to '"/Library/Server/Web/Data/Sites/PHPCI/public"'.
   2. Change the Directory directive to '<Directory "/Library/Server/Web/Data/Sites/PHPCI/public">'.
