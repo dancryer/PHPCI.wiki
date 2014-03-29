@@ -57,10 +57,10 @@ sudo chmod 766 PHPCI/config.yml
 sudo chmod 766 composer.json
   ```
 
-4. Install [Composer](https://getcomposer.org/doc/00-intro.md) from your home directory (using Terminal):
+4. Install [Composer](https://getcomposer.org/doc/00-intro.md) (continue in the same directory as you were in the previous step):
 
   ```
-curl -sS https://getcomposer.org/installer | php
+sudo curl -sS https://getcomposer.org/installer | sudo php
 sudo mv composer.phar composer
  ```
 
