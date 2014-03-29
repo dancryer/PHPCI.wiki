@@ -1,5 +1,3 @@
-**Please note: while the installation itself works, there are still permission issues when trying to build. This document will be updated as soon as they are resolved.**
-
 It is possible, with just a little bit of tweaking, to get PHPCI running on a vanilla Mavericks Server installation.
 
 1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
@@ -120,4 +118,4 @@ Failed to clone remote git repository.
 sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
   ```
 
-  This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server.
+  This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server. (This is discussed in detail in [issue #114](https://github.com/Block8/PHPCI/issues/114).)
