@@ -5,16 +5,13 @@ It is possible, with just a little bit of tweaking, to get PHPCI running on a va
   1. Follow the instructions at the end of the brew installation process for setting up MySQL to start automatically.
   2. Start MySQL as instructed.
   3. Log into MySQL as instructed.
-  4. Create a new database 'phpci':
-```
-CREATE DATABASE phpci;
-```
+  4. Create a new database 'phpci': ```CREATE DATABASE phpci;```
   5. Create a new user 'phpci' (substitute password, of course):
-```
-use mysql;
-GRANT ALL PRIVILEGES ON *.* to 'phpci'@'localhost' IDENTIFIED by 'password' WITH GRANT OPTION;
-FLUSH PRIVILEGES;
-```
+    ```
+    use mysql;
+    GRANT ALL PRIVILEGES ON *.* to 'phpci'@'localhost' IDENTIFIED by 'password' WITH GRANT OPTION;
+    FLUSH PRIVILEGES;
+    ```
   6. Exit out of MySQL by typing ```exit``` and hitting enter.
   7. Be sure to verify you can log into mysql using your newly created user:
 ```
