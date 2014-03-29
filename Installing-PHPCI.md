@@ -7,6 +7,7 @@
 * PHP must have OpenSSL support available and enabled.
 
 #### The installation process:
+(If you are installing on Mac, see [Vanilla Mac Mavericks Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide).)
 * Step 1: `git clone https://github.com/Block8/PHPCI.git`
 * Step 2: `cd PHPCI`
 * Step 3: `composer install`
