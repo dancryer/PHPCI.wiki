@@ -1,11 +1,27 @@
 It is possible, with just a little bit of tweaking, to get PHPCI running on a vanilla Mavericks Server installation.
 
-1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run 'brew doctor' to make sure everything is set up correctly.
-2. Install MySQL using Homebrew. In your Terminal type: 'brew install mysql'.
+1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
+
+  ```
+brew doctor
+  ```
+
+  to make sure everything is set up correctly.
+2. Install MySQL using Homebrew. In your Terminal type: 
+
+  ```
+brew install mysql
+  ```
+
   1. Follow the instructions at the end of the brew installation process for setting up MySQL to start automatically.
   2. Start MySQL as instructed.
   3. Log into MySQL as instructed.
-  4. Create a new database 'phpci': ```CREATE DATABASE phpci;```
+  4. Create a new database 'phpci':
+
+    ```
+CREATE DATABASE phpci;
+    ```
+
   5. Create a new user 'phpci' (substitute password, of course):
 
     ```
@@ -14,8 +30,19 @@ GRANT ALL PRIVILEGES ON *.* to 'phpci'@'localhost' IDENTIFIED by 'password' WITH
 FLUSH PRIVILEGES;
     ```
 
-  6. Exit out of MySQL by typing ```exit``` and hitting enter.
-  7. Be sure to verify you can log into mysql using your newly created user: ```mysql -u phpci -p password```
+  6. Exit out of MySQL by typing
+
+    ```
+exit
+    ```
+
+  and hitting enter.
+  7. Be sure to verify you can log into mysql using your newly created user:
+
+    ```
+mysql -u phpci -p password
+    ```
+
     If this doesn't work, you will need to troubleshoot this before proceeding.
 3. Now install PHPCI in the correct location:
 
