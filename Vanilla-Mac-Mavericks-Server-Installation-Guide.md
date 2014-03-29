@@ -62,6 +62,8 @@ sudo chmod 766 composer.json
   ```
 sudo curl -sS https://getcomposer.org/installer | sudo php
 sudo mv composer.phar composer
+sudo composer update
+sudo composer install
  ```
 
   Be sure to leave it in the PHPCI root directory ([issue explanation](https://github.com/Block8/PHPCI/issues/303)).
