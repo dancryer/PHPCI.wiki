@@ -46,11 +46,11 @@ mysql -u phpci -p password
     ```
 
     If this doesn't work, you will need to troubleshoot this before proceeding.
-3. Now install PHPCI in the correct location:
-
+3. Now install PHPCI in the correct location. Be sure to substitute <username> with the local computer admin user that set up OS X Server (you will get chmod() permission errors when building if this is set incorrectly, may require some troubleshooting):
   ```
 cd /Library/Server/Web/Data/Sites
 sudo git clone https://github.com/Block8/PHPCI.git
+sudo chmod -R <username> PHPCI
 cd PHPCI
 sudo composer install
 sudo chmod +x ./console
