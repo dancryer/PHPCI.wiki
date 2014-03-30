@@ -237,7 +237,7 @@ cd /Library/Server/Web/Data/Sites/PHPCI/
   ```
 sudo mv /Library/Server/Web/Data/Sites/PHPCI/public/install.php /Library/Server/Web/Data/Sites/PHPCI/public/install.old
   ``` 
-9. If you are using git for any of your projects, you will likely get the following error:
+9. The first time you add a project from a new git repository, be sure to run the build manually, as you might otherwise encounter the following error:
   ```
 Failed to clone remote git repository.
   ```
