@@ -247,10 +247,11 @@ sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
   ```
   This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server. (This is discussed in detail in [issue #114](https://github.com/Block8/PHPCI/issues/114).)
 
-Credits:
+References:
 * [MySQL Installation Guide](http://www.macminivault.com/mysql-mavericks/)
 * [mCrypt Installation Guide](http://coolestguidesontheplanet.com/install-mcrypt-php-mac-osx-10-9-mavericks-development-server/)
 * [MongoDB Installation Guide](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
 * [PHP-mongo Installation Guide](http://www.php.net/manual/en/mongo.installation.php)
 * [PEAR Installation Guide](http://pear.php.net/manual/en/installation.getting.php)
 * [Composer Installation Guide](https://getcomposer.org/doc/00-intro.md)
+* [Enable Write Permissions for Apache Built Into Mac OS X](http://francoisdeschenes.com/2013/02/26/enable-write-permissions-for-apache-built-into-mac-os-x)
