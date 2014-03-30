@@ -188,9 +188,11 @@ php -i
 cd /Library/Server/Web/Data/Sites
 sudo git clone https://github.com/Block8/PHPCI.git
     ```
-  2. Set ownership of files to your user:
+  2. Set ownership of files to your user and make composer.json writable.:
     ```
 sudo chown -R <username> PHPCI
+cd PHPCI
+chmod 766 composer.json
     ```
 8. Configure your web site:
   1. If you want to host on a port other than 80, create a new website. Otherwise open the default web site settings by double-clicking on it.
