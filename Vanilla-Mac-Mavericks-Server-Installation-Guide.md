@@ -12,10 +12,10 @@ Note: This guide is not complete and is under review and revamping.
   2. Enter your account password and follow the rest of the instructions.
   3. This will have installed MySQL, a preference pane, and MySQL Pro for you, if you chose to do so.
   4. Get your MySQL root password, which was saved in a text file on your desktop:
+
     ```
 cat ~/Desktop/MYSQL_PASSWORD
     ```
-
   5. Use that password to log into mysql:
     ```
 cd ~
