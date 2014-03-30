@@ -1,3 +1,5 @@
+Note: This guide is not complete and is under review and revamping.
+
 It is possible, with just a little bit of tweaking, to get PHPCI running on a vanilla Mavericks Server installation.
 
 1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
