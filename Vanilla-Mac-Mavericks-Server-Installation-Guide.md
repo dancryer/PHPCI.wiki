@@ -1,4 +1,3 @@
-Note: This guide is not complete and is under review and revamping.
 
 ## OS X Server
 Install OS X Server from the App Store.
