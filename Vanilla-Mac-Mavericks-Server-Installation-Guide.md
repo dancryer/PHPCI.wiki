@@ -1,5 +1,161 @@
 Note: This guide is not complete and is under review and revamping.
 
+1. Install OS X Server from the App Store.
+2. Install XCode from the App Store.
+  1. Open XCode.
+  2. Open Preferences > Locations.
+  3. Select the latest version of the Command Line Tools.
+  4. Close Preferences and Quit XCode.
+  5. Open a Terminal and type: `xcode-select --install` and click the Install button in the resulting alert window.
+3. Install MySQL:
+  1. Open a Terminal, and type: `bash <(curl -Ls http://git.io/eUx7rg)`
+  2. Enter your account password and follow the rest of the instructions.
+  3. This will have installed MySQL, a preference pane, and MySQL Pro for you, if you chose to do so.
+  4. Get your MySQL root password, which was saved in a text file on your desktop:
+    ```
+cat ~/Desktop/MYSQL_PASSWORD
+    ```
+  5. Use that password to log into mysql:
+    ```
+cd ~
+mysql -u root -p
+    ```
+  6. Create the new PHPCI database:
+    ```
+CREATE DATABASE phpci;
+    ```
+  7. Create the new PHPCI user, of course supplementing 'password' with your own password:
+    ```
+use mysql;
+GRANT ALL PRIVILEGES ON *.* to 'phpci'@'localhost' IDENTIFIED by 'password' WITH GRANT OPTION;
+FLUSH PRIVILEGES;
+    ```
+  8. Exit MySQL if all went well using the `exit` command.
+  9. Test that the new PHPCI user has access:
+    ```
+mysql -u phpci -p
+    ```
+    If all went well, you should now be at the mysql prompt. Go ahead and exit back out.
+3. Install mCrypt:
+  1. Open a Terminal and enter:
+    ```
+cd ~
+mkdir ~/mcrypt
+cd ~/mcrypt
+curl -O http://tcpdiag.dl.sourceforge.net/project/mcrypt/Libmcrypt/2.5.8/libmcrypt-2.5.8.tar.gz
+    ```
+  2. Determine the version of PHP installed: `php -v`. As of Mavericks 10.9.2 PHP is running at version 5.4.24. If your version varies, please adjust the file names in the following steps accordingly.
+  3. Download the appropriate [source code in tar.gz](http://php.net/releases/index.php) for your php version into the mcrypt folder.
+  4. Expand both files and remove the archives:
+    ```
+cd ~/mcrypt
+tar -zxvf libmcrypt-*.tar*
+tar -zxvf php-*.tar*
+rm *.tar*
+    ```
+  5. Install autoconf:
+    ```
+cd ~/mcrypt
+curl -O http://ftp.gnu.org/gnu/autoconf/autoconf-latest.tar.gz
+tar xvfz autoconf-latest.tar.gz
+cd autoconf-*
+./configure
+make
+sudo make install
+    ```
+  5. Configure libmcrypt:
+    ```
+cd ~/mcrypt/libmcrypt-*
+./configure
+make
+sudo make install
+    ```
+  6. Compile PHP mcrypt extension:
+    ```
+cd ~/mcrypt/php-*/ext/mcrypt/
+/usr/bin/phpize
+    ```
+    The output should look something like the following:
+    > PHP Api Version:         20100412
+    > Zend Module Api No:      20100525
+    > Zend Extension Api No:   220100525
+    ```
+./configure
+make
+sudo make install
+    ```
+    This should result in the following text at the end:
+    > Libraries have been installed in:
+    >    /Users/localadmin/mcrypt/php-5.4.24/ext/mcrypt/modules
+  7. Add the module to php.ini:
+    ```
+sudo nano /etc/php.ini
+    ```
+    If this file is empty, `CTRL-X` out of nano, and do the following, then nano back into php.ini with the above command (otherwise skip this):
+    ```
+sudo cp /etc/php.ini.default /etc/php.ini
+sudo chmod u+w /etc/php.ini
+    ```
+    Scroll to the end of the file and add the following line:
+    ```
+extension=mcrypt.so
+    ```
+    Look for the `extension_dir` declaration using `CTRL-W`. It should look something like this:
+    > extension_dir = "/usr/lib/php/extensions/no-debug-non-zts-20100525/"
+  8. Restart Apache:
+    ```
+sudo apachectl restart
+    ```
+  9. Verify that mcrypt is installed, by searching through the output for crypt (open a new Terminal window using `CMD-T`, then type the following command, then use `CMD-F` to find 'mcrypt'):
+    ```
+php -i
+    ```
+  10. Delete the mcrypt folder we used for installation:
+    ```
+cd ~
+rm -R mcrypt
+    ```
+4. (Optional) If your project uses MongoDB, you will need to install it as well:
+  1. Install the latest version of MongoDB:
+    ```
+mkdir ~/mongo
+cd ~/mongo
+curl -O http://fastdl.mongodb.org/osx/mongodb-osx-x86_64-2.4.9.tgz
+tar -zxvf mongodb-osx-x86_64-2.4.9.tgz
+sudo mkdir -p /usr/local/mongodb-osx-x86_64-2.4.9
+    ```
+  2. Then (commands are separated to ensure that the sudo password isn't filled in by accident):
+    ```
+sudo cp -R -n mongodb-osx-x86_64-2.4.9/ /usr/local/mongodb-osx-x86_64-2.4.9
+sudo mkdir /data
+sudo mkdir /data/db
+sudo chown `id -u` /data/db
+    ```
+  3. Now we need to add the MongoDB binaries to the environment PATH variable:
+    ```
+sudo nano /etc/paths
+    ```
+  4. Add the following to the end of the file on a new line:
+    ```
+/usr/local/mongodb-osx-x86_64-2.4.9/bin
+    ```
+    Then hit `CTRL-X` and save and close.
+  5. At this point you will need to restart your Mac to see the path changes.
+  6. Test that MongoDB works:
+    ```
+cd ~
+mongod
+    ```
+
+
+
+Credits:
+* [MySQL Installation Guide](http://www.macminivault.com/mysql-mavericks/)
+* [mCrypt Installation Guide](http://coolestguidesontheplanet.com/install-mcrypt-php-mac-osx-10-9-mavericks-development-server/)
+* [MongoDB Installation Guide](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
+* 
+
+
 It is possible, with just a little bit of tweaking, to get PHPCI running on a vanilla Mavericks Server installation.
 
 1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
