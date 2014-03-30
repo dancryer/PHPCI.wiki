@@ -63,14 +63,14 @@ cd autoconf-*
 make
 sudo make install
     ```
-  5. Configure libmcrypt:
+  6. Configure libmcrypt:
     ```
 cd ~/mcrypt/libmcrypt-*
 ./configure
 make
 sudo make install
     ```
-  6. Compile PHP mcrypt extension:
+  7. Compile PHP mcrypt extension:
     ```
 cd ~/mcrypt/php-*/ext/mcrypt/
 /usr/bin/phpize
@@ -87,7 +87,7 @@ sudo make install
     This should result in the following text at the end:
     > Libraries have been installed in:
     >    /Users/localadmin/mcrypt/php-5.4.24/ext/mcrypt/modules
-  7. Add the module to php.ini:
+  8. Add the module to php.ini:
     ```
 sudo nano /etc/php.ini
     ```
@@ -102,15 +102,15 @@ extension=mcrypt.so
     ```
     Look for the `extension_dir` declaration using `CTRL-W`. It should look something like this:
     > extension_dir = "/usr/lib/php/extensions/no-debug-non-zts-20100525/"
-  8. Restart Apache:
+  9. Restart Apache:
     ```
 sudo apachectl restart
     ```
-  9. Verify that mcrypt is installed, by searching through the output for crypt (open a new Terminal window using `CMD-T`, then type the following command, then use `CMD-F` to find 'mcrypt'):
+  10. Verify that mcrypt is installed, by searching through the output for crypt (open a new Terminal window using `CMD-T`, then type the following command, then use `CMD-F` to find 'mcrypt'):
     ```
 php -i
     ```
-  10. Delete the mcrypt folder we used for installation:
+  11. Delete the mcrypt folder we used for installation:
     ```
 cd ~
 rm -R mcrypt
@@ -130,160 +130,125 @@ sudo cp -R -n mongodb-osx-x86_64-2.4.9/ /usr/local/mongodb-osx-x86_64-2.4.9
 sudo mkdir /data
 sudo mkdir /data/db
 sudo chown `id -u` /data/db
+sudo ln -s /usr/local/mongodb-osx-x86_64-2.0.0/ /usr/local/bin/mongodb
     ```
-  3. Now we need to add the MongoDB binaries to the environment PATH variable:
+  6. Add the binaries to your PATH variable:
     ```
-sudo nano /etc/paths
+export PATH=${PATH}:/usr/local/mongodb/bin
     ```
-  4. Add the following to the end of the file on a new line:
-    ```
-/usr/local/mongodb-osx-x86_64-2.4.9/bin
-    ```
-    Then hit `CTRL-X` and save and close.
-  5. At this point you will need to restart your Mac to see the path changes.
-  6. Test that MongoDB works:
+  7. Test that MongoDB works:
     ```
 cd ~
 mongod
     ```
-
-
-
-Credits:
-* [MySQL Installation Guide](http://www.macminivault.com/mysql-mavericks/)
-* [mCrypt Installation Guide](http://coolestguidesontheplanet.com/install-mcrypt-php-mac-osx-10-9-mavericks-development-server/)
-* [MongoDB Installation Guide](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
-* 
-
-
-It is possible, with just a little bit of tweaking, to get PHPCI running on a vanilla Mavericks Server installation.
-
-1. Install [Homebrew](http://brew.sh) as outlined on their site. Be sure to run
-
-  ```
-brew doctor
-  ```
-
-  to make sure everything is set up correctly.
-2. Install all requisites using Homebrew:
-
-  ```
-brew install php55
-  ```
-  Follow the instructions at the end of the install to get it configured on your system. Be sure to update the Apache and CLI settings. Be sure to [set your timezone in the new php.ini](http://stackoverflow.com/questions/16765158/date-it-is-not-safe-to-rely-on-the-systems-timezone-settings-in-codeigniter) file as well, as otherwise PHPCI will complain when running builds.
-3. Then install the modules and packages we need:
-
-  ```
-brew install php55-xdebug php55-mcrypt mongodb composer
-  ```
-
-4. Install MySQL using Homebrew. In your Terminal type: 
-
-  ```
-brew install mysql
-  ```
-
-  1. Follow the instructions at the end of the brew installation process for setting up MySQL to start automatically.
-  2. Start MySQL as instructed.
-  3. Log into MySQL as instructed.
-  4. Create a new database 'phpci':
-
+    It should start the mongodb service and wait for a connection. [Open your browser](http://localhost:28017) to connect.
+5. (Optional) Install PHP-mongo module, if you installed MongoDB.
+  1. Install PEAR (and PECL, which comes bundled with PEAR):
     ```
-CREATE DATABASE phpci;
+mkdir ~/pear
+cd ~/pear
+curl -O http://pear.php.net/go-pear.phar
+sudo php -d detect_unicode=0 go-pear.phar
     ```
-
-  5. Create a new user 'phpci' (substitute password, of course):
-
+  2. Add PEAR to your PATH variable:
     ```
-use mysql;
-GRANT ALL PRIVILEGES ON *.* to 'phpci'@'localhost' IDENTIFIED by 'password' WITH GRANT OPTION;
-FLUSH PRIVILEGES;
+export PATH=${PATH}:/Users/localadmin/pear/bin
     ```
-
-  6. Exit out of MySQL by typing
-
+  3. Test that it works:
     ```
-exit
+pear
     ```
-
-  and hitting enter.
-  7. Be sure to verify you can log into mysql using your newly created user:
-
+  4. Install php-mongo:
     ```
-mysql -u phpci -p password
+sudo pecl install mongo
     ```
-
-    If this doesn't work, you will need to troubleshoot this before proceeding.
-4. Now install PHPCI in the correct location. Be sure to substitute <username> with the local computer admin user that set up OS X Server (you will get chmod() permission errors when building if this is set incorrectly, may require some troubleshooting):
-
-  ```
+  5. Add extension to php.ini:
+    ```
+sudo nano /etc/php.ini
+    ```
+    Paste the following right below the mysql module we added earlier:
+    ```
+extension=mongo.so
+    ```
+    Then `CTRL-X` and save to exit.
+  6. Verify that php-mongo is installed, open a new Terminal:
+    ```
+php -i
+    ```
+    Search for 'mongo' using `CMD-F`.
+6. Now we need to install the web server:
+  1. Open Server App, and go to the first item, typically named after your computer.
+  2. Change your Host name to the url you want your machine accessed by.
+  3. Change your computer name to something that makes sense.
+  4. Next, click on the Websites menu item, but turn the service on yet.
+  5. Make sure that 'Enable PHP web applications' is checked.
+7. Download PHPCI:
+  1. Open a Terminal:
+    ```
 cd /Library/Server/Web/Data/Sites
 sudo git clone https://github.com/Block8/PHPCI.git
-sudo chmod -R <username> PHPCI
-cd PHPCI
-sudo composer install
-sudo chmod +x ./console
-sudo touch PHPCI/config.yml
-sudo chmod 766 PHPCI/config.yml
-sudo chmod 766 composer.json
-  ```
-
-7. Next install Mavericks Server, if you haven't already, but do not turn Website services on just yet.
-8. Open Server App, and go to the first item, typically named after your computer.
-  1. Change your Host name to the url you want your machine accessed by.
-  2. Change your computer name to something that makes sense.
-9. Click on the Websites tab at the lower left.
-10. If you want to host on a port other than 80, create a new website. Otherwise open the default web site settings by double-clicking on it.
-Step 9. Set the following items:
-  1. Specify the root folder as '/Library/Server/Web/Data/Sites/PHPCI/public'
-  2. Edit Advanced Settings and make sure that .htaccess overrides are turned on.
-  3. Press OK.
-11. Back at the terminal, edit the appropriate vhosts file in '/Library/Server/Web/Config/apache2/sites/'. If you are using the default site on port 80, it will be called 0000_any_80_.conf. Example:
-
+    ```
+  2. Set ownership of files to your user:
+    ```
+sudo chown -R <username> PHPCI
+    ```
+8. Configure your web site:
+  1. If you want to host on a port other than 80, create a new website. Otherwise open the default web site settings by double-clicking on it.
+  2. Set the following items:
+    1. Specify the root folder as '/Library/Server/Web/Data/Sites/PHPCI/public'
+    2. Edit Advanced Settings and make sure that .htaccess overrides are turned on.
+    3. Press OK.
+  3. Back at the terminal, edit the appropriate vhosts file in '/Library/Server/Web/Config/apache2/sites/'. If you are using the default site on port 80, it will be called 0000_any_80_.conf. Example:
   ```
 sudo nano /Library/Server/Web/Config/apache2/sites/0000_any_80_.conf
   ```
-
-12. Make the following changes:
-  1. Change the DocumentRoot to '"/Library/Server/Web/Data/Sites/PHPCI/public"'.
-  2. Change the Directory directive to '<Directory "/Library/Server/Web/Data/Sites/PHPCI/public">'.
-  3. Change AllowOverride to 'All'.
-  4. Add the following before the closing </Directory> tag:
-
+  4. Make the following changes:
+    1. Change the DocumentRoot to '"/Library/Server/Web/Data/Sites/PHPCI/public"'.
+    2. Change the Directory directive to '<Directory "/Library/Server/Web/Data/Sites/PHPCI/public">'.
+    3. Change AllowOverride to 'All'.
+    4. Add the following before the closing </Directory> tag:
     ```
                 RewriteEngine On
                 RewriteCond %{REQUEST_FILENAME} !-f
                 RewriteCond %{REQUEST_FILENAME} !-d
                 RewriteRule . /index.php [L]
     ```
-
-13. Back in Mavericks Server App, go to Web Sites, and turn the service on.
-14. You should now be able to browse to your PHPCI server by clicking on the arrow at the bottom, by default called 'View Server Website'. But there is still a bit of Terminal work to do:
-15. Run the following command to finish the installation on the Terminal (this will help if there are any errors):
-
+  5. Install Composer locally to PHPCI:
+  ```
+cd /Library/Server/Web/Data/Sites/PHPCI
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar composer
+chmod +x composer
+  ```
+  6. Let's make sure the project vendors are installed and updated:
+  ```
+./composer update
+  ```
+  7. Run the following command to finish the installation on the Terminal (this will help to determine if any errors occur, as you wouldn't be able to tell using the web interface):
   ```
 cd /Library/Server/Web/Data/Sites/PHPCI/
-sudo ./console phpci:install
+./console phpci:install
   ```
-
-  ** Note that you may need to specify 127.0.0.1 as your database server, instead of using localhost. **
-16. Once that is completed, verify that you can log into your PHPCI server.
-17. If everything is working as expected, rename the install.php file for security:
-
+  8. Back in Mavericks Server App, go to Web Sites, and turn the service on.
+  9. You should now be able to browse to your PHPCI server by clicking on the arrow at the bottom, by default called 'View Server Website'.
+  10. If everything is working as expected, rename the install.php file for security:
   ```
 sudo mv /Library/Server/Web/Data/Sites/PHPCI/public/install.php /Library/Server/Web/Data/Sites/PHPCI/public/install.old
   ``` 
-
-18. If you are using git for any of your projects, you will likely get the following error:
-
+9. If you are using git for any of your projects, you will likely get the following error:
   ```
 Failed to clone remote git repository.
   ```
-
   To get around this, schedule a build in PHPCI, then run the build command manually:
-
   ```
 sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
   ```
-
   This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server. (This is discussed in detail in [issue #114](https://github.com/Block8/PHPCI/issues/114).)
+
+Credits:
+* [MySQL Installation Guide](http://www.macminivault.com/mysql-mavericks/)
+* [mCrypt Installation Guide](http://coolestguidesontheplanet.com/install-mcrypt-php-mac-osx-10-9-mavericks-development-server/)
+* [MongoDB Installation Guide](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
+* [PHP-mongo Installation Guide](http://www.php.net/manual/en/mongo.installation.php)
+* [PEAR Installation Guide](http://pear.php.net/manual/en/installation.getting.php)
+* [Composer Installation Guide](https://getcomposer.org/doc/00-intro.md)
