@@ -15,6 +15,7 @@ Note: This guide is not complete and is under review and revamping.
     ```
 cat ~/Desktop/MYSQL_PASSWORD
     ```
+
   5. Use that password to log into mysql:
     ```
 cd ~
@@ -142,7 +143,7 @@ cd ~
 mongod
     ```
     It should start the mongodb service and wait for a connection. [Open your browser](http://localhost:28017) to connect.
-  8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc.
+  8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc. (Unfortunately it won't allow you to configure automatic start on boot, but that seems to be planned.) Add `/usr/local/mongodb/bin/mongod` as the binary location, and turn it on. You will have to do this after each reboot.
 5. (Optional) Install PHP-mongo module, if you installed MongoDB.
   1. Install PEAR (and PECL, which comes bundled with PEAR):
     ```
