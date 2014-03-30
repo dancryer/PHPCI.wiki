@@ -1,8 +1,9 @@
+** Important: Please reference [Installing PHPCI](https://github.com/Block8/PHPCI/wiki/Installing-PHPCI) for additional information! **
 
-## OS X Server
+### OS X Server
 Install OS X Server from the App Store.
 
-## XCode
+### XCode
 Install XCode from the App Store, then:
 
 1. Open XCode.
@@ -11,7 +12,7 @@ Install XCode from the App Store, then:
 4. Close Preferences and Quit XCode.
 5. Open a Terminal and type: `xcode-select --install` and click the Install button in the resulting alert window.
 
-## MySQL
+### MySQL
 1. Open a Terminal, and type: `bash <(curl -Ls http://git.io/eUx7rg)`
 2. Enter your account password and follow the rest of the instructions.
 3. This will have installed MySQL, a preference pane, and MySQL Pro for you, if you chose to do so.
@@ -46,7 +47,7 @@ mysql -u phpci -p
   ```
   If all went well, you should now be at the mysql prompt. Go ahead and exit back out.
 
-## mCrypt
+### mCrypt
 Install mCrypt:
 
 1. Open a Terminal and enter:
@@ -175,7 +176,7 @@ mongod
   It should start the mongodb service and wait for a connection. [Open your browser](http://localhost:28017) to connect.
 8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc. (Unfortunately it won't allow you to configure automatic start on boot, but that seems to be planned.) Add `/usr/local/mongodb/bin/mongod` as the binary location, and turn it on. You will have to do this after each reboot.
 
-## PHP mongo Module
+### PHP mongo Module
 ** (Optional) ** Install PHP-mongo module, if you installed MongoDB.
 1. Install PEAR (and PECL, which comes bundled with PEAR):
 
@@ -218,7 +219,7 @@ php -i
   ```
   Search for 'mongo' using `CMD-F`.
 
-## Web Server
+### Web Server
 Now we need to install the web server:
 
   1. Open Server App, and go to the first item, typically named after your computer.
@@ -227,7 +228,7 @@ Now we need to install the web server:
   4. Next, click on the Websites menu item, but turn the service on yet.
   5. Make sure that 'Enable PHP web applications' is checked.
 
-## PHPCI
+### PHPCI
 Download PHPCI:
 
 1. Open a Terminal:
@@ -243,7 +244,7 @@ sudo chmod -R +a '_www allow read,write,delete,add_file,add_subdirectory,file_in
 cd PHPCI
 sudo chmod 766 composer.json
   ```
-## Configure your web site:
+### Configure your web site:
 1. If you want to host on a port other than 80, create a new website. Otherwise open the default web site settings by double-clicking on it.
 2. Set the following items:
 
@@ -295,7 +296,7 @@ sudo ./console phpci:install
 sudo mv /Library/Server/Web/Data/Sites/PHPCI/public/install.php /Library/Server/Web/Data/Sites/PHPCI/public/install.old
   ``` 
 
-## First Time Builds with GIT
+### First Time Builds with GIT
 The first time you add a project from a new git repository, be sure to run the build manually, as you might otherwise encounter the following error:
 
   ```
@@ -308,7 +309,7 @@ sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
   ```
 This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server. (This is discussed in detail in [issue #114](https://github.com/Block8/PHPCI/issues/114).)
 
-## References:
+### References:
 * [MySQL Installation Guide](http://www.macminivault.com/mysql-mavericks/)
 * [mCrypt Installation Guide](http://coolestguidesontheplanet.com/install-mcrypt-php-mac-osx-10-9-mavericks-development-server/)
 * [MongoDB Installation Guide](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
