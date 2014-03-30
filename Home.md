@@ -2,6 +2,7 @@
 
 #### Getting Started
 * [Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)
+* [Vanilla OSX Mavericks Server Installation Guide](/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
 * [Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)
 * [Setting up Logging](/Block8/PHPCI/wiki/Logging)
 * [Autobuilding From GitHub](/Block8/PHPCI/wiki/Autobuilding-From-GitHub)
