@@ -142,7 +142,7 @@ cd ~
 mongod
     ```
     It should start the mongodb service and wait for a connection. [Open your browser](http://localhost:28017) to connect.
-  8. Download and install the [MongoDB Preferences Pane](https://github.com/remysaissy/mongodb-macosx-prefspane). This will help with automatic startup on boot, etc.
+  8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc.
 5. (Optional) Install PHP-mongo module, if you installed MongoDB.
   1. Install PEAR (and PECL, which comes bundled with PEAR):
     ```
