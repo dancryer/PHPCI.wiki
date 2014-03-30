@@ -1,61 +1,74 @@
 Note: This guide is not complete and is under review and revamping.
 
-1. Install OS X Server from the App Store.
-2. Install XCode from the App Store.
-  1. Open XCode.
-  2. Open Preferences > Locations.
-  3. Select the latest version of the Command Line Tools.
-  4. Close Preferences and Quit XCode.
-  5. Open a Terminal and type: `xcode-select --install` and click the Install button in the resulting alert window.
-3. Install MySQL:
-  1. Open a Terminal, and type: `bash <(curl -Ls http://git.io/eUx7rg)`
-  2. Enter your account password and follow the rest of the instructions.
-  3. This will have installed MySQL, a preference pane, and MySQL Pro for you, if you chose to do so.
-  4. Get your MySQL root password, which was saved in a text file on your desktop:
+## OS X Server
+Install OS X Server from the App Store.
 
-    ```
+## XCode
+Install XCode from the App Store, then:
+1. Open XCode.
+2. Open Preferences > Locations.
+3. Select the latest version of the Command Line Tools.
+4. Close Preferences and Quit XCode.
+5. Open a Terminal and type: `xcode-select --install` and click the Install button in the resulting alert window.
+
+## MySQL
+1. Open a Terminal, and type: `bash <(curl -Ls http://git.io/eUx7rg)`
+2. Enter your account password and follow the rest of the instructions.
+3. This will have installed MySQL, a preference pane, and MySQL Pro for you, if you chose to do so.
+4. Get your MySQL root password, which was saved in a text file on your desktop:
+
+  ```
 cat ~/Desktop/MYSQL_PASSWORD
-    ```
-  5. Use that password to log into mysql:
-    ```
+  ```
+5. Use that password to log into mysql:
+
+  ```
 cd ~
 mysql -u root -p
-    ```
-  6. Create the new PHPCI database:
-    ```
+  ```
+6. Create the new PHPCI database:
+
+  ```
 CREATE DATABASE phpci;
-    ```
-  7. Create the new PHPCI user, of course supplementing 'password' with your own password:
-    ```
+  ```
+7. Create the new PHPCI user, of course supplementing 'password' with your own password:
+
+  ```
 use mysql;
 GRANT ALL PRIVILEGES ON *.* to 'phpci'@'localhost' IDENTIFIED by 'password' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
-    ```
-  8. Exit MySQL if all went well using the `exit` command.
-  9. Test that the new PHPCI user has access:
-    ```
+  ```
+8. Exit MySQL if all went well using the `exit` command.
+9. Test that the new PHPCI user has access:
+
+  ```
 mysql -u phpci -p
-    ```
-    If all went well, you should now be at the mysql prompt. Go ahead and exit back out.
-3. Install mCrypt:
-  1. Open a Terminal and enter:
-    ```
+  ```
+  If all went well, you should now be at the mysql prompt. Go ahead and exit back out.
+
+## mCrypt
+Install mCrypt:
+1. Open a Terminal and enter:
+
+  ```
 cd ~
 mkdir ~/mcrypt
 cd ~/mcrypt
 curl -O http://tcpdiag.dl.sourceforge.net/project/mcrypt/Libmcrypt/2.5.8/libmcrypt-2.5.8.tar.gz
-    ```
-  2. Determine the version of PHP installed: `php -v`. As of Mavericks 10.9.2 PHP is running at version 5.4.24. If your version varies, please adjust the file names in the following steps accordingly.
-  3. Download the appropriate [source code in tar.gz](http://php.net/releases/index.php) for your php version into the mcrypt folder.
-  4. Expand both files and remove the archives:
-    ```
+  ```
+2. Determine the version of PHP installed: `php -v`. As of Mavericks 10.9.2 PHP is running at version 5.4.24. If your version varies, please adjust the file names in the following steps accordingly.
+3. Download the appropriate [source code in tar.gz](http://php.net/releases/index.php) for your php version into the mcrypt folder.
+4. Expand both files and remove the archives:
+
+  ```
 cd ~/mcrypt
 tar -zxvf libmcrypt-*.tar*
 tar -zxvf php-*.tar*
 rm *.tar*
-    ```
-  5. Install autoconf:
-    ```
+  ```
+5. Install autoconf:
+
+  ```
 cd ~/mcrypt
 curl -O http://ftp.gnu.org/gnu/autoconf/autoconf-latest.tar.gz
 tar xvfz autoconf-latest.tar.gz
@@ -63,35 +76,40 @@ cd autoconf-*
 ./configure
 make
 sudo make install
-    ```
-  6. Configure libmcrypt:
-    ```
+  ```
+6. Configure libmcrypt:
+
+  ```
 cd ~/mcrypt/libmcrypt-*
 ./configure
 make
 sudo make install
-    ```
-  7. Compile PHP mcrypt extension:
-    ```
+  ```
+7. Compile PHP mcrypt extension:
+
+  ```
 cd ~/mcrypt/php-*/ext/mcrypt/
 /usr/bin/phpize
-    ```
-    The output should look something like the following:
-    > PHP Api Version:         20100412
-    > Zend Module Api No:      20100525
-    > Zend Extension Api No:   220100525
-    ```
+  ```
+  The output should look something like the following:
+
+  > PHP Api Version:         20100412
+  > Zend Module Api No:      20100525
+  > Zend Extension Api No:   220100525
+
+  ```
 ./configure
 make
 sudo make install
-    ```
-    This should result in the following text at the end:
-    > Libraries have been installed in:
-    >    /Users/localadmin/mcrypt/php-5.4.24/ext/mcrypt/modules
-  8. Add the module to php.ini:
-    ```
+  ```
+  This should result in the following text at the end:
+
+  > Libraries have been installed in:
+  >    /Users/localadmin/mcrypt/php-5.4.24/ext/mcrypt/modules
+8. Add the module to php.ini:
+  ```
 sudo nano /etc/php.ini
-    ```
+  ```
     If this file is empty, `CTRL-X` out of nano, and do the following, then nano back into php.ini with the above command (otherwise skip this):
     ```
 sudo cp /etc/php.ini.default /etc/php.ini
