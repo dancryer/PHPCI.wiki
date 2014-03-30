@@ -190,9 +190,9 @@ sudo git clone https://github.com/Block8/PHPCI.git
     ```
   2. Set ownership of files to your user and make composer.json writable.:
     ```
-sudo chown -R <username> PHPCI
+sudo chmod -R +a '_www allow read,write,delete,add_file,add_subdirectory,file_inherit,directory_inherit' PHPCI
 cd PHPCI
-chmod 766 composer.json
+sudo chmod 766 composer.json
     ```
 8. Configure your web site:
   1. If you want to host on a port other than 80, create a new website. Otherwise open the default web site settings by double-clicking on it.
@@ -206,7 +206,7 @@ sudo nano /Library/Server/Web/Config/apache2/sites/0000_any_80_.conf
   ```
   4. Make the following changes:
     1. Change the DocumentRoot to '"/Library/Server/Web/Data/Sites/PHPCI/public"'.
-    2. Change the Directory directive to '<Directory "/Library/Server/Web/Data/Sites/PHPCI/public">'.
+    2. Change the Directory directive to '<Directory "/Library/Server/Web/Data/Sites/PHPCI">'.
     3. Change AllowOverride to 'All'.
     4. Add the following before the closing </Directory> tag:
     ```
@@ -218,18 +218,18 @@ sudo nano /Library/Server/Web/Config/apache2/sites/0000_any_80_.conf
   5. Install Composer locally to PHPCI:
   ```
 cd /Library/Server/Web/Data/Sites/PHPCI
-curl -sS https://getcomposer.org/installer | php
-mv composer.phar composer
-chmod +x composer
+sudo curl -sS https://getcomposer.org/installer | sudo php
+sudo mv composer.phar composer
+sudo chmod +x composer
   ```
   6. Let's make sure the project vendors are installed and updated:
   ```
-./composer update
+sudo ./composer update
   ```
   7. Run the following command to finish the installation on the Terminal (this will help to determine if any errors occur, as you wouldn't be able to tell using the web interface):
   ```
 cd /Library/Server/Web/Data/Sites/PHPCI/
-./console phpci:install
+sudo ./console phpci:install
   ```
   8. Back in Mavericks Server App, go to Web Sites, and turn the service on.
   9. You should now be able to browse to your PHPCI server by clicking on the arrow at the bottom, by default called 'View Server Website'.
