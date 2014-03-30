@@ -1,4 +1,4 @@
-** Important: Please reference [Installing PHPCI](https://github.com/Block8/PHPCI/wiki/Installing-PHPCI) for additional information! **
+* Important: Please reference [Installing PHPCI](https://github.com/Block8/PHPCI/wiki/Installing-PHPCI) for additional information! *
 
 ### OS X Server
 Install OS X Server from the App Store.
@@ -308,6 +308,17 @@ To get around this, schedule a build in PHPCI, then run the build command manual
 sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
   ```
 This will add the RSA key for your git repo host to your key file, essentially telling the system that you trust this server. (This is discussed in detail in [issue #114](https://github.com/Block8/PHPCI/issues/114).)
+
+### Automatic Builds with Cron Jobs
+Perform the following command in a Terminal to enable the automatic build process:
+
+```
+env EDITOR=nano crontab -e
+```
+Then paste the following:
+
+>* * * * * sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
+Hit `CTRL-X`, save and quit. Now PHPCI will monitor every minute for pending jobs and fire them off.
 
 ### References:
 * [MySQL Installation Guide](http://www.macminivault.com/mysql-mavericks/)
