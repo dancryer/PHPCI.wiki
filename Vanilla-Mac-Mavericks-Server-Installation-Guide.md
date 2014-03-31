@@ -153,7 +153,9 @@ cd ~/mcrypt/php-*/ext/mcrypt/
   The output should look something like the following:
 
   > PHP Api Version:         20100412
+
   > Zend Module Api No:      20100525
+
   > Zend Extension Api No:   220100525
 
   ```
@@ -233,7 +235,12 @@ cd ~
 mongod
   ```
   It should start the mongodb service and wait for a connection. [Open your browser](http://localhost:28017) to connect.
-8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc. (Unfortunately it won't allow you to configure automatic start on boot, but that seems to be planned.) Add `/usr/local/mongodb/bin/mongod` as the binary location, and turn it on. You will have to do this after each reboot.
+8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc. (Unfortunately it won't allow you to configure automatic start on boot, but that seems to be planned.) Add
+
+  ```
+/usr/local/mongodb/bin/mongod
+  ```
+  as the binary location, and turn it on. You will have to do this after each reboot.
 
 ### PHP mongo Module
 **(Optional)** Install PHP-mongo module, if you installed MongoDB.
