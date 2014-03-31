@@ -1,4 +1,4 @@
-* Important: Please reference [Installing PHPCI](https://github.com/Block8/PHPCI/wiki/Installing-PHPCI) for additional information! *
+**Important: Please reference [Installing PHPCI](https://github.com/Block8/PHPCI/wiki/Installing-PHPCI) for additional information!**
 
 ### OS X Server
 Install OS X Server from the App Store.
