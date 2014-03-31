@@ -333,3 +333,4 @@ Hit `CTRL-X`, save and quit. Now PHPCI will monitor every minute for pending job
 * [PEAR Installation Guide](http://pear.php.net/manual/en/installation.getting.php)
 * [Composer Installation Guide](https://getcomposer.org/doc/00-intro.md)
 * [Enable Write Permissions for Apache Built Into Mac OS X](http://francoisdeschenes.com/2013/02/26/enable-write-permissions-for-apache-built-into-mac-os-x)
+* [Terminal 101: Creating Cron Jobs](http://www.maclife.com/article/columns/terminal_101_creating_cron_jobs)
