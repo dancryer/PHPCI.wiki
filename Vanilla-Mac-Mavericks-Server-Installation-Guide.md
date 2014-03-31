@@ -47,6 +47,26 @@ mysql -u phpci -p
   ```
   If all went well, you should now be at the mysql prompt. Go ahead and exit back out.
 
+### PEAR & PECL
+1. Install PEAR (and PECL, which comes bundled with PEAR):
+
+  ```
+mkdir ~/pear
+cd ~/pear
+curl -O http://pear.php.net/go-pear.phar
+sudo php -d detect_unicode=0 go-pear.phar
+  ```
+2. Add PEAR to your PATH variable:
+
+  ```
+export PATH=${PATH}:/Users/localadmin/pear/bin
+  ```
+3. Test that it works:
+
+  ```
+pear
+  ```
+
 ### xDebug
 Let's install xdebug using PECL:
 
@@ -203,30 +223,12 @@ mongod
 
 ### PHP mongo Module
 **(Optional)** Install PHP-mongo module, if you installed MongoDB.
-1. Install PEAR (and PECL, which comes bundled with PEAR):
-
-  ```
-mkdir ~/pear
-cd ~/pear
-curl -O http://pear.php.net/go-pear.phar
-sudo php -d detect_unicode=0 go-pear.phar
-  ```
-2. Add PEAR to your PATH variable:
-
-  ```
-export PATH=${PATH}:/Users/localadmin/pear/bin
-  ```
-3. Test that it works:
-
-  ```
-pear
-  ```
-4. Install php-mongo:
+1. Install php-mongo:
 
   ```
 sudo pecl install mongo
   ```
-5. Add extension to php.ini:
+2. Add extension to php.ini:
 
   ```
 sudo nano /etc/php.ini
@@ -237,7 +239,7 @@ sudo nano /etc/php.ini
 extension=mongo.so
   ```
   Then `CTRL-X` and save to exit.
-6. Verify that php-mongo is installed, open a new Terminal:
+3. Verify that php-mongo is installed, open a new Terminal:
 
   ```
 php -i
