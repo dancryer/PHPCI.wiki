@@ -110,7 +110,12 @@ mkdir ~/mcrypt
 cd ~/mcrypt
 curl -O http://tcpdiag.dl.sourceforge.net/project/mcrypt/Libmcrypt/2.5.8/libmcrypt-2.5.8.tar.gz
   ```
-2. Determine the version of PHP installed: `php -v`. As of Mavericks 10.9.2 PHP is running at version 5.4.24. If your version varies, please adjust the file names in the following steps accordingly.
+2. Determine the version of PHP installed:
+
+  ```
+php -v
+  ```
+As of Mavericks 10.9.2 PHP is running at version 5.4.24. If your version varies, please adjust the file names in the following steps accordingly.
 3. Download the appropriate [source code in tar.gz](http://php.net/releases/index.php) for your php version into the mcrypt folder.
 4. Expand both files and remove the archives:
 
