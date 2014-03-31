@@ -320,7 +320,9 @@ env EDITOR=nano crontab -e
 ```
 Then paste the following:
 
->* * * * * sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
+```
+* * * * * sudo /usr/bin/php /Library/Server/Web/Data/Sites/PHPCI/console phpci:run-builds
+```
 Hit `CTRL-X`, save and quit. Now PHPCI will monitor every minute for pending jobs and fire them off.
 
 ### References:
