@@ -142,9 +142,11 @@ php -i
 cd ~
 rm -R mcrypt
   ```
-4. (Optional) If your project uses MongoDB, you will need to install it as well:
 
-  1. Install the latest version of MongoDB:
+### MongoDB
+**(Optional)** If your project uses MongoDB, you will need to install it as well:
+
+1. Install the latest version of MongoDB:
 
   ```
 mkdir ~/mongo
@@ -177,7 +179,7 @@ mongod
 8. Download and install the [MongoDB Preferences Pane](https://github.com/ivanvc/mongodb-prefpane/downloads). This will help with automatic startup on boot, etc. (Unfortunately it won't allow you to configure automatic start on boot, but that seems to be planned.) Add `/usr/local/mongodb/bin/mongod` as the binary location, and turn it on. You will have to do this after each reboot.
 
 ### PHP mongo Module
-** (Optional) ** Install PHP-mongo module, if you installed MongoDB.
+**(Optional)** Install PHP-mongo module, if you installed MongoDB.
 1. Install PEAR (and PECL, which comes bundled with PEAR):
 
   ```
