@@ -7,6 +7,8 @@
 * [Setting up Logging](/Block8/PHPCI/wiki/Logging)
 * [Autobuilding From GitHub](/Block8/PHPCI/wiki/Autobuilding-From-GitHub)
 
+#### Configuration
+* [Injecting variables into messages](/Block8/PHPCI/wiki/Interpolation)
 #### Plugins
 * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin) - `atoum`
 * [Behat](/Block8/PHPCI/wiki/Behat-Plugin) - `behat`
