@@ -244,6 +244,7 @@ sudo chmod -R +a '_www allow read,write,delete,add_file,add_subdirectory,file_in
 cd PHPCI
 sudo chmod 766 composer.json
   ```
+
 ### Configure your web site:
 1. If you want to host on a port other than 80, create a new website. Otherwise open the default web site settings by double-clicking on it.
 2. Set the following items:
