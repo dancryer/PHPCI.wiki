@@ -62,7 +62,7 @@ sudo nano /etc/php.ini
 Now, search for 'extension=' using `CTRL-W`, then add the following under the existing comment section:
 
 ```
-zend_extension=xdebug.so
+zend_extension=/usr/lib/php/extensions/no-debug-non-zts-20100525/xdebug.so
 ```
 And finally restart Apache:
 
