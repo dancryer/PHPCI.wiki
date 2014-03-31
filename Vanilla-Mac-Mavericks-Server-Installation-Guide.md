@@ -47,6 +47,29 @@ mysql -u phpci -p
   ```
   If all went well, you should now be at the mysql prompt. Go ahead and exit back out.
 
+### xDebug
+Let's install xdebug using PECL:
+
+```
+cd ~
+sudo pecl install xdebug
+```
+Open a Terminal and let's edit our php.ini file:
+
+```
+sudo nano /etc/php.ini
+```
+Now, search for 'extension=' using `CTRL-W`, then add the following under the existing comment section:
+
+```
+zend_extension=xdebug.so
+```
+And finally restart Apache:
+
+```
+sudo apachectl restart
+```
+
 ### mCrypt
 Install mCrypt:
 
@@ -118,7 +141,7 @@ sudo nano /etc/php.ini
 sudo cp /etc/php.ini.default /etc/php.ini
 sudo chmod u+w /etc/php.ini
   ```
-  Scroll to the end of the file and add the following line:
+  Look for 'extension=' using `CTRL-W` again, and add the following under any existing entries:
 
   ```
 extension=mcrypt.so
