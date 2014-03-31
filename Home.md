@@ -9,6 +9,7 @@
 
 #### Configuration
 * [Injecting variables into messages](/Block8/PHPCI/wiki/Interpolation)
+
 #### Plugins
 * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin) - `atoum`
 * [Behat](/Block8/PHPCI/wiki/Behat-Plugin) - `behat`
