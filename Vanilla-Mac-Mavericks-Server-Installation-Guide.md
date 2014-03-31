@@ -10,10 +10,19 @@ Install XCode from the App Store, then:
 2. Open Preferences > Locations.
 3. Select the latest version of the Command Line Tools.
 4. Close Preferences and Quit XCode.
-5. Open a Terminal and type: `xcode-select --install` and click the Install button in the resulting alert window.
+5. Open a Terminal and type:
+
+  ```
+xcode-select --install
+  ```
+  and click the Install button in the resulting alert window.
 
 ### MySQL
-1. Open a Terminal, and type: `bash <(curl -Ls http://git.io/eUx7rg)`
+1. Open a Terminal, and type:
+
+  ```
+bash <(curl -Ls http://git.io/eUx7rg)
+  ```
 2. Enter your account password and follow the rest of the instructions.
 3. This will have installed MySQL, a preference pane, and MySQL Pro for you, if you chose to do so.
 4. Get your MySQL root password, which was saved in a text file on your desktop:
