@@ -26,6 +26,8 @@ test:
         directory:
             - "tests/"
         run_from: "phpunit/"
+        coverage: "tests/logs/coverage"
+        args: "--stderr"
     php_mess_detector:
         allow_failures: true
     php_code_sniffer:
