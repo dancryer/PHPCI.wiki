@@ -34,3 +34,6 @@ Historically, the project hasn't followed any particular code standards. However
 * All files must contain the standard file-level docblock, including the copyright, license and link tags.
 
 All pull requests will be checked against these standards. If you're modifying a file as part of your change which does not comply with the above, please make the necessary changes to bring it into compliance prior to submitting the pull request.
+
+### Other Requirements
+When you're adding new features or functionality, or you're updating existing functionality, please ensure that the relevant documentation is also either created or updated on the Wiki.
