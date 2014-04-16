@@ -1,18 +1,16 @@
 ####Pre-requisites:
 * PHP 5.3.3+
 * A web server. We prefer nginx.
-* Git to clone this repository.
+* Composer (https://getcomposer.org/download/)
+* Git (http://git-scm.com/downloads)
 * A MySQL server to connect to (doesn't have to be on the same server.)
 * PHPCI needs to be able to run `exec()` and `shell_exec()`, so make sure these functions are not disabled
 * PHP must have OpenSSL support available and enabled.
 
 #### The installation process:
 (If you are installing on Mac, see [Vanilla Mac Mavericks Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide).)
-* Step 1: `git clone https://github.com/Block8/PHPCI.git`
-* Step 2: `cd PHPCI`
-* Step 3: `composer install`
-* Step 4: `chmod +x ./console`
-* Step 5: `./console phpci:install`
+* Step 1: `composer create-project block8/phpci testphpci --keep-vcs --no-dev`
+* Step 2: `./console phpci:install`
 * Add a virtual host to your web server, pointing to the directory "public" where you cloned PHPCI into.
 * You'll need to set up rewrite rules to point all non-existent requests to PHPCI.
 
