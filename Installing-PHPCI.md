@@ -12,9 +12,9 @@
 * Step 2: `cd PHPCI`
 * Step 3: `composer install`
 * Step 4: `chmod +x ./console`
-* You can now choose to use either the web installer `/install.php` via your browser, or the console installer: `./console phpci:install`
+* Step 5: `./console phpci:install`
 * Add a virtual host to your web server, pointing to the directory "public" where you cloned PHPCI into.
-* You'll need to set up rewrite rules to point all non-existant requests to PHPCI.
+* You'll need to set up rewrite rules to point all non-existent requests to PHPCI.
 
 **Apache Example (require mod_rewrite installed)**:
 
