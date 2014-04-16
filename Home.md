@@ -10,6 +10,9 @@
 #### Configuration
 * [Injecting variables into messages](/Block8/PHPCI/wiki/Interpolation)
 
+#### Contributing
+* [Contributing to PHPCI](https://github.com/Block8/PHPCI/wiki/Contributing-to-PHPCI)
+
 #### Plugins
 * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin) - `atoum`
 * [Behat](/Block8/PHPCI/wiki/Behat-Plugin) - `behat`
