@@ -131,6 +131,7 @@ rm *.tar*
 cd ~/mcrypt
 curl -O http://ftp.gnu.org/gnu/autoconf/autoconf-latest.tar.gz
 tar xvfz autoconf-latest.tar.gz
+rm autoconf-l*.gz
 cd autoconf-*
 ./configure
 make
