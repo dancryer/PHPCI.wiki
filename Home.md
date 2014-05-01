@@ -9,7 +9,7 @@
 #### Using PHPCI
 * [Automatically building commits pushed to Github](/Block8/PHPCI/wiki/Autobuilding-From-GitHub)
 * [Injecting variables into messages](/Block8/PHPCI/wiki/Interpolation)
-* [Project Status Images](https://github.com/Block8/PHPCI/wiki/Project-Status-Images)
+* [Project Status Images and Status Page](https://github.com/Block8/PHPCI/wiki/Project-Status-Images-and-Page)
 
 #### Contributing
 * [Contributing to PHPCI](https://github.com/Block8/PHPCI/wiki/Contributing-to-PHPCI)
