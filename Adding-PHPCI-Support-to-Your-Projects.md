@@ -2,6 +2,7 @@ Similar to Travis CI, to support PHPCI in your project, you simply need to add a
 
 ```yml
 build_settings:
+    clone_depth: 1 # depth of 1 is a shallow clone, remove this line to clone entire repo
     ignore:
         - "vendor"
         - "tests"
