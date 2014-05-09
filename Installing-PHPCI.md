@@ -1,5 +1,5 @@
 ####Pre-requisites:
-* PHP 5.3.3+
+* PHP 5.3.8+
 * A web server. We prefer nginx.
 * Composer (https://getcomposer.org/download/)
 * Git (http://git-scm.com/downloads)
