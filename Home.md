@@ -42,3 +42,6 @@
 * [PHP Spec](/Block8/PHPCI/wiki/PHP-Spec-Plugin) - `php_spec`
 * [PHP Unit](/Block8/PHPCI/wiki/PHP-Unit-Plugin) - `php_unit`
 * [Shell](/Block8/PHPCI/wiki/Shell-Plugin) - `shell`
+
+#### 3rd Party and custom plugins
+* [Setup 3rd party plugins](/Block8/PHPCI/wiki/custom-plugins-setup)
