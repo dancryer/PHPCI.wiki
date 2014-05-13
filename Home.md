@@ -7,10 +7,10 @@
 * [Setting up Logging](/Block8/PHPCI/wiki/Logging)
 
 #### Using PHPCI
-* Automatically building commits
-  * [pushed to Github](/Block8/PHPCI/wiki/Autobuilding-From-GitHub)
-  * [pushed to Bitbucket](/Block8/PHPCI/wiki/Autobuilding-from-Bitbucket)
-  * [pushed to Git](/Block8/PHPCI/wiki/Autobuilding-From-Git)
+* Automatically building commits pushed to
+  * [Github](/Block8/PHPCI/wiki/Autobuilding-From-GitHub)
+  * [Bitbucket](/Block8/PHPCI/wiki/Autobuilding-from-Bitbucket)
+  * [Git](/Block8/PHPCI/wiki/Autobuilding-From-Git)
 * [Injecting variables into messages](/Block8/PHPCI/wiki/Interpolation)
 * [Project Status Images and Status Page](https://github.com/Block8/PHPCI/wiki/Project-Status-Images-and-Page)
 
