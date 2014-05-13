@@ -12,8 +12,10 @@ PROJECT_ID=1
 PHPCI_URL="http://my.server.com/PHPCI/"
 
 trigger_hook() {
+        BRANCH=$(git rev-parse --symbolic --abbrev-ref $3)
+
         echo "Sending webhook"
-        curl "$PHPCI_URL/webhook/git/$PROJECT_ID?branch=$3&commit=$2"
+        curl "$PHPCI_URL/webhook/git/$PROJECT_ID?branch=$BRANCH&commit=$2"
 }
 
 if [ -n "$1" -a -n "$2" -a -n "$3" ]; then
