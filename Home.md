@@ -28,6 +28,7 @@
 * [Email](/Block8/PHPCI/wiki/Email-Plugin) - `email`
 * [Env](/Block8/PHPCI/wiki/Env-Plugin) - `env`
 * [Grunt](/Block8/PHPCI/wiki/Grunt-Plugin) - `grunt`
+* [Hipchat](/Block8/PHPCI/wiki/Hipchat-Notify-Plugin) - `hipchat_notify`
 * [IRC](/Block8/PHPCI/wiki/IRC-Plugin) - `irc`
 * [Lint](/Block8/PHPCI/wiki/Lint-Plugin) - `lint`
 * [MySQL](/Block8/PHPCI/wiki/MySQL-Plugin) - `mysql`
