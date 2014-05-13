@@ -1,3 +1,8 @@
+## Requirements
+- A git repository on a server (bare or plain does not matter)
+- [curl](http://curl.haxx.se) to send the web hook
+
+## Installation
 1. Create a new file `post-receive` inside the [git `hooks` directory](http://www.git-scm.com/book/en/Customizing-Git-Git-Hooks) with the following content:
 
 ```
@@ -7,7 +12,8 @@ PROJECT_ID=1
 PHPCI_URL="http://my.server.com/PHPCI/"
 
 trigger_hook() {
-        echo "$PHPCI_URL/webhook/git/$PROJECT_ID?branch=$3&commit=$2"
+        echo "Sending webhook"
+        curl "$PHPCI_URL/webhook/git/$PROJECT_ID?branch=$3&commit=$2"
 }
 
 if [ -n "$1" -a -n "$2" -a -n "$3" ]; then
