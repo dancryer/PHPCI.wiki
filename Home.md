@@ -5,6 +5,7 @@
     * [Vanilla OSX Mavericks Server Installation Guide](/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
 * [Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)
 * [Setting up Logging](/Block8/PHPCI/wiki/Logging)
+* [Updating PHPCI](http://github.com/Block8/PHPCI/wiki/Updating-PHPCI)
 
 #### Using PHPCI
 * Automatically building commits pushed to
