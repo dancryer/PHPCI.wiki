@@ -308,9 +308,9 @@ sudo nano /Library/Server/Web/Config/apache2/sites/0000_any_80_.conf
   ```
 4. Make the following changes:
 
-  1. Change the DocumentRoot to '"/Library/Server/Web/Data/Sites/PHPCI/public"'.
-  2. Change the Directory directive to '<Directory "/Library/Server/Web/Data/Sites/PHPCI">'.
-  3. Change AllowOverride to 'All'.
+  1. Change the DocumentRoot to `"/Library/Server/Web/Data/Sites/PHPCI/public"`.
+  2. Change the Directory directive to `<Directory "/Library/Server/Web/Data/Sites/PHPCI">`.
+  3. Change AllowOverride to `All`.
   4. Add the following before the closing </Directory> tag:
 
   ```
