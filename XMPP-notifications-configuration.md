@@ -21,6 +21,9 @@ complete:
     xmpp:
         username: "login@gmail.com"
         password: "AZERTY123"
+        recipients:
+            - "recipient1@jabber.org"
+            - "recipient2@jabber.org"    
         server: "gtalk.google.com"
         tls: 1
         alias: "PHPCi Notification"
