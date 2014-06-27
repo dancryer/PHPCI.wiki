@@ -5,9 +5,5 @@ Updating PHPCI to the latest release, or even dev-master updates is something th
 3. Go to the PHPCI Plugin Admin page, and re-add the plugins you use, if necessary.
 4. Return to the PHPCI root folder in your Terminal window.
 5. Update the PHPCI database: `sudo ./console phpci:update`
-6. Update the composer and its packages:
-  ```shell
-  sudo composer self-update
-  sudo composer update
-  ```
+6. Update the composer and its packages: `sudo composer self-update && composer update`
 7. Return to the PHPCI admin and run a build to make sure everything is working as expected.
