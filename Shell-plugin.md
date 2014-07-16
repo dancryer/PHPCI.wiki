@@ -20,4 +20,4 @@ shell:
     - "chmod u+x %buildpath%/bin/console"
     - "%buildpath%/bin/console build"
 ```
-
+[See variables which you can use in shell commands](https://github.com/Block8/PHPCI/wiki/Interpolation)
