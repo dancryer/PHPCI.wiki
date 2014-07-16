@@ -19,4 +19,5 @@ php_mess_detector:
         - "naming"
         - "somedir/customruleset.xml"
     allow_failures: true
+    zero_config: true # do not make build as failed if something was detected
 ```
