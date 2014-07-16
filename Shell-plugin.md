@@ -18,6 +18,6 @@ shell:
 shell:
     - "cd /www"
     - "chmod u+x %buildpath%/bin/console"
-    - "%BUILD_PATH%/bin/console build"
+    - "%buildpath%/bin/console build"
 ```
 
