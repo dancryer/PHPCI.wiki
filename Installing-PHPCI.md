@@ -55,3 +55,19 @@ You'll want to set up PHPCI to run as a regular cronjob, so run `crontab -e` and
     * * * * * /usr/bin/php /path/to/phpci/console phpci:run-builds
     
 Obviously, make sure you change the `/path/to/phpci` to the directory in which you installed PHPCI, and update the PHP path if necessary.
+
+***Add Composer***
+
+```bash
+cd /path/to/phpci
+wget https://getcomposer.org/composer.phar
+chmod +x composer.phar
+```
+
+***Permissions***
+
+The user under which your executed `crontab -e` above, should have write permissions to `PHPCI/build` directory.
+So
+```bash
+chmod u+w PHPCI/build
+```
