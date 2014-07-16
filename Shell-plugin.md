@@ -17,7 +17,7 @@ shell:
 ```yml
 shell:
     - "cd /www"
-    - "chmod u+x %BUILD_PATH%/bin/console"
+    - "chmod u+x %buildpath%/bin/console"
     - "%BUILD_PATH%/bin/console build"
 ```
 
