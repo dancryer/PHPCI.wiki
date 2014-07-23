@@ -34,6 +34,18 @@ location / {
 }
 ```
 
+**Lighttpd Example (lighttpd >= `1.4.24`)**
+```
+$HTTP["host"] =~ "^phpci\.example\.com$" {
+        # Rewrite all requests to non-physical files
+        url.rewrite-if-not-file =
+        (
+            "^(.*)$" => "index.php/$1"
+        )
+}
+
+```
+
 **Built-in PHP Server Example**:
 
 You can use the built-in PHP server `php -S localhost:8080` by adding `public/routing.php`.
