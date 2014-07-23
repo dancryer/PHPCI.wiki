@@ -38,7 +38,7 @@ location / {
 
 This example uses the `$HTTP["host"]` conditional block because `$HTTP["url"]` blocks aren't supported with url rewriting in lighttpd <= `1.4.33` (source: [lighttpd docs for mod_rewrite](http://redmine.lighttpd.net/projects/1/wiki/Docs_ModRewrite)). In lighttpd >= `1.4.34` however, [this has been fixed](http://redmine.lighttpd.net/issues/2526).
 
-If you ~~would like~~ are forced to use lighttpd <= `1.4.24`, [you can use mod_magnet and Lua instead] (http://redmine.lighttpd.net/projects/1/wiki/AbsoLUAtion).
+***lighttpd <= `1.4.33`***
 ```
 $HTTP["host"] =~ "^phpci\.example\.com$" {
         # Rewrite all requests to non-physical files
@@ -47,8 +47,21 @@ $HTTP["host"] =~ "^phpci\.example\.com$" {
             "^(.*)$" => "index.php/$1"
         )
 }
-
 ```
+
+***lighttpd >= `1.4.34`***
+```
+$HTTP["url"] =~ "^www\.example\.com\/PHPCI/$" {
+        # Rewrite all requests to non-physical files
+        url.rewrite-if-not-file =
+        (
+            "^(.*)$" => "index.php/$1"
+        )
+}
+```
+
+If you ~~would like~~ are forced to use lighttpd <= `1.4.24`, [you can use mod_magnet and Lua instead] (http://redmine.lighttpd.net/projects/1/wiki/AbsoLUAtion).
+
 
 **Built-in PHP Server Example**:
 
