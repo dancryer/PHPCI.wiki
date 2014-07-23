@@ -34,7 +34,11 @@ location / {
 }
 ```
 
-**Lighttpd Example (lighttpd >= `1.4.24`)**
+**Lighttpd Example (lighttpd >= `1.4.24`):**
+
+This example uses the `$HTTP["host"]` conditional block because `$HTTP["url"]` blocks aren't supported with url rewriting in lighttpd <= `1.4.33` (source: [lighttpd docs for mod_rewrite](http://redmine.lighttpd.net/projects/1/wiki/Docs_ModRewrite)). In lighttpd >= `1.4.34` however, [this has been fixed](http://redmine.lighttpd.net/issues/2526).
+
+If you ~~would like~~ are forced to use lighttpd <= `1.4.24`, [you can use mod_magnet and Lua instead] (http://redmine.lighttpd.net/projects/1/wiki/AbsoLUAtion).
 ```
 $HTTP["host"] =~ "^phpci\.example\.com$" {
         # Rewrite all requests to non-physical files
