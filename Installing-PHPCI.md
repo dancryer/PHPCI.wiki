@@ -51,7 +51,7 @@ $HTTP["host"] =~ "^phpci\.example\.com$" {
 
 **lighttpd >= `1.4.34`**
 ```
-$HTTP["url"] =~ "^www\.example\.com\/PHPCI/$" {
+$HTTP["url"] =~ "^\/PHPCI/$" {
         # Rewrite all requests to non-physical files
         url.rewrite-if-not-file =
         (
