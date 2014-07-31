@@ -78,11 +78,25 @@ if (file_exists(__DIR__ . '/' . $_SERVER['REQUEST_URI'])) {
 
 **Finally** 
 
+There are a couple ways of running PHPCI builds. If you want to run multiple builds at the same time, but don't mind waiting *up to* 1 minute for a cron job to execute, you should use the cron method.
+
+****Cron method****
+
 You'll want to set up PHPCI to run as a regular cronjob, so run `crontab -e` and enter the following:
 
     * * * * * /usr/bin/php /path/to/phpci/console phpci:run-builds
     
 Obviously, make sure you change the `/path/to/phpci` to the directory in which you installed PHPCI, and update the PHP path if necessary.
+
+****Daemon method****
+
+If you only want to run one build at a time or want your builds to run immediately after they're created, you should use the daemonise method. Run the following command, from the root of your PHPCI installation:
+
+```
+nohup php daemonise phpci:daemonise > daemon.log &
+```
+
+Output will be streamed into the `daemon.log` file.
 
 ***Add Composer***
 
