@@ -1,4 +1,4 @@
-Runs PHP Code Sniffer Fixer against your build.
+Runs PHP Coding Standards Fixer against your build.
 
 ### Configuration Options:
 
