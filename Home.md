@@ -40,7 +40,7 @@
 * [Phing](/Block8/PHPCI/wiki/Phing-Plugin) - `phing`
 * [PHP Code Sniffer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Plugin) - `php_code_sniffer`
 * [PHP Copy/Paste Detector](/Block8/PHPCI/wiki/PHP-Copy-Paste-Detector-Plugin) - `php_cpd`
-* [PHP Code Sniffer Fixer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Fixer-Plugin) - `php_cs_fixer`
+* [PHP Coding Standards Fixer](/Block8/PHPCI/wiki/PHP-Coding-Standards-Fixer-plugin) - `php_cs_fixer`
 * [PHP Docblock Checker](/Block8/PHPCI/wiki/PHP-Docblock-Checker) - `php_docblock_checker`
 * [PHP Loc](/Block8/PHPCI/wiki/PHP-Loc-Plugin) - `php_loc`
 * [PHP Mess Detector](/Block8/PHPCI/wiki/PHP-Mess-Detector-Plugin) - `php_mess_detector`
