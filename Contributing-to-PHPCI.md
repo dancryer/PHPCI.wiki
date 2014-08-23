@@ -25,8 +25,8 @@ Block 8 are committed to PHPCI being a truly free and open source project, provi
 ### Not sure what to start with?
 We maintain two labels within our issue tracker that may be of interest to new contributors:
 
-* [The "Easy Fix" List](https://github.com/Block8/PHPCI/issues?labels=easy+fix)
-* [The "Priority" List](https://github.com/Block8/PHPCI/issues?labels=priority+list) 
+* [The "Easy Fix" List](https://github.com/Block8/PHPCI/labels/flag:easy-fix)
+* [The "Priority" List](https://github.com/Block8/PHPCI/labels/flag:priority) 
 
 ### Coding Standards
 Historically, the project hasn't followed any particular code standards. However, we now try to enforce the following rules:
