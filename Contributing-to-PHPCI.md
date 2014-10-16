@@ -3,7 +3,7 @@ Contributions to PHPCI are very much encouraged, and we do our best to make it a
 ### Before You Start
 Before you start, please make sure that you are aware of, and agree to, the following conditions of contribution:
 
-* By making a contribution to PHPCI, you accept that you are granting copyright ownership for that contribution to Block 8 Limited - the company responsible for PHPCI.
+* By making a contribution to PHPCI, you accept that you are granting copyright ownership for that contribution to Block 8 Limited - the company responsible for PHPCI. In countries where copyright reassignment is not permitted, you grant Block 8 Limited a perpetual, non-exclusive licence to use your contribution in any way and for any purpose.
 
 * By making a contribution to PHPCI, you accept that your code will be released under the open-source [BSD 2-Clause Licence](https://github.com/Block8/PHPCI/blob/master/LICENSE.md).
 
@@ -11,10 +11,10 @@ Block 8 are committed to PHPCI being a truly free and open source project, provi
 
 ### The Contribution Process
 
-0. If you are thinking of making a large change: go on the [mailing list](https://groups.google.com/forum/#!forum/php-ci) and make your suggestion. It might be that someone already has a plan or could help you out!
+0. If you are thinking of making a large change or feature addition, [open an issue](/Block8/PHPCI/issues) titled "Intent to implement: <Your Feature>". Describe your idea in detail and discuss it with the community. It might be that someone already has a plan, could help you out, or your idea may simply not be suitable for the project at this time.
 1. Fork the PHPCI project on Github
 2. Add a feature or fix a bug - We recommend that you do this on a branch within your repository.
-3. Create a pull request containing just the one change you want to contribute back to PHPCI. If you have more than one feature or bug fix, please create separate branches within your repository, and then submit a separate pull request for each one.
+3. Create a pull request containing just the one change you want to contribute back to PHPCI. If you have more than one feature or bug fix, please create separate branches within your repository, and then submit a separate pull request for each one. Your pull request should use the template detailed below.
 4. We'll then review your pull request and give any necessary feedback, this could be:
     * Suggestions to improve your implementation
     * Questions
@@ -29,7 +29,7 @@ We maintain two labels within our issue tracker that may be of interest to new c
 * [The "Priority" List](https://github.com/Block8/PHPCI/labels/flag:priority) 
 
 ### Coding Standards
-Historically, the project hasn't followed any particular code standards. However, we now try to enforce the following rules:
+Historically, the project hasn't followed any particular code standards. However, we now require that all contributions meet at least the following guidelines:
 
 * PSR-1 & PSR-2 compliance for all code
 * Doc-blocks for all classes and methods
@@ -39,3 +39,18 @@ All pull requests will be checked against these standards. If you're modifying a
 
 ### Other Requirements
 When you're adding new features or functionality, or you're updating existing functionality, please ensure that the relevant documentation is also either created or updated on the Wiki.
+
+### Pull Request Template
+
+All pull requests should use the following template (deleting where appropriate):
+
+```
+Contribution Type: bug fix | new plugin | new feature | refactor | cosmetic
+Primary Area: front-end | plugins | builder
+Link to Intent to Implement: 
+Link to Bug:
+
+Description of change: (i.e. Adding a new plugin to support tool X)
+
+Description of solution: (i.e. Created a new plugin named ToolX, used library X to implement, see link)
+```
