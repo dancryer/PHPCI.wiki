@@ -17,7 +17,8 @@
 * [Project Status Images and Status Page](https://github.com/Block8/PHPCI/wiki/Project-Status-Images-and-Page)
 
 #### Contributing
-* [Contributing to PHPCI](https://github.com/Block8/PHPCI/wiki/Contributing-to-PHPCI)
+* [Contributing to PHPCI](/Block8/PHPCI/wiki/Contributing-to-PHPCI)
+* [Maintainers](/Block8/PHPCI/wiki/Maintainers)
 
 #### Plugins
 * [Atoum](/Block8/PHPCI/wiki/Atoum-Plugin) - `atoum`
