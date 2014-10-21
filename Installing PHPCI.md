@@ -8,7 +8,10 @@
 * PHP must have OpenSSL support available and enabled as well as have the mcrypt extension installed.
 
 ##The installation process:
-(If you are installing on Mac, see [Vanilla Mac Mavericks Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide).)
+If you are installing on Mac, see:
+* [Vanilla Mac Mavericks Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide).)
+* [Vanilla Mac Yosemite Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Installation-on-OS-X-10.10-Yosemite-with-OS-X-Server-4)
+
 * Step 1: `./composer.phar create-project block8/phpci testphpci --keep-vcs --no-dev`
 * Step 2: `./testphpci/console phpci:install`
 * Add a virtual host to your web server, pointing to the directory "public" where you cloned PHPCI into.
