@@ -8,8 +8,7 @@
 * PHP must have OpenSSL support available and enabled as well as have the mcrypt extension installed.
 
 ##The installation process:
-If you are installing on Mac, see:
-
+###Mac Installation Guides
 - [Vanilla Mac Mavericks Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
 - [Vanilla Mac Yosemite Server Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Installation-on-OS-X-10.10-Yosemite-with-OS-X-Server-4)
 
