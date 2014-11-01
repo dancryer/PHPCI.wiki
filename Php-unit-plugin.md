@@ -16,6 +16,5 @@ test:
     php_unit:
         config:
             - "path/to/phpunit.xml"
-        directory:
-            - "app/tests/"
+        path: "app/tests/"
 ```
