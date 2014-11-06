@@ -5,7 +5,7 @@ Similar to the [standard PHP Lint plugin](https://github.com/Block8/PHPCI/wiki/L
 ```
 test:
   php_parallel_lint:
-    directories:
+    directory:
       - "app"
       - "public"
 ```
