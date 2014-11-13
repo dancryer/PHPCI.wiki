@@ -23,3 +23,17 @@ test:
             - "path/to/phpunit.xml"
         path: "app/tests/"
 ```
+
+### Debugging
+If standard logging of PHPCI is not enough, to get standard output from any command, including PHPUnit, edit `BaseCommandExecutor::executeCommand()` to see what exactly is wrong
+* Run `composer update` in phpunit plugin directory of PHPCI to get all of its dependencies
+* If phpunit is inside of the project's composer.json, it might interfere with PHPCI's phpunit installation
+* Make sure you have XDebug installed.`The Xdebug extension is not loaded. No code coverage will be generated.`
+Otherwise test report parsing in `TapParser` will fail, wanting coverage report as well `Invalid TAP string, number of tests does not match specified test count.`
+* If you are using xml configuration, make sure you include logging output
+```
+<logging>
+	<log type="tap" target="php://stdout"/>
+	<log type="coverage-text" target="php://stdout" showUncoveredFiles="false"/>
+</logging>
+```
