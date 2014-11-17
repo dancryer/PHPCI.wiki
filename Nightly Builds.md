@@ -8,4 +8,4 @@ If you would like to do nightly builds, it is possible to perform a build via we
 
 The default branch is the master branch.
 
-If you want to do automatically nightly builds you can create a cron with one of the commands above.
+You can create a cron with one of the commands above.
