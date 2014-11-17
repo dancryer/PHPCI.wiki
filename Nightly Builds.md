@@ -1,4 +1,4 @@
-If you would like to do for e.g. nightly builds, it is possible to perform a build via webhook.
+If you would like to do nightly builds, it is possible to perform a build via webhook.
 
 **Example 1:**
 `curl --data "branch=<branch>&commit=<commit>" http://phpci.example.com/webhook/git/<project_id>`
