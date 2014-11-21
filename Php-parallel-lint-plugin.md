@@ -1,11 +1,9 @@
 Similar to the [standard PHP Lint plugin](https://github.com/Block8/PHPCI/wiki/Lint-plugin), except that it uses the [PHP Parallel Lint](https://github.com/JakubOnderka/PHP-Parallel-Lint) project to run.
 
-###Example:
+###Example to run codeception with default setup:
 
 ```
 test:
-  php_parallel_lint:
-    directory:
-      - "app"
-      - "public"
+  codeception:
+    config: "."
 ```
