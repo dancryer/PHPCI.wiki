@@ -12,17 +12,21 @@
 - Vanilla Mac Yosemite Server [Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Installation-on-OS-X-10.10-Yosemite-with-OS-X-Server-4)
 
 ##Standard installation process:
-* Step 1: `./composer.phar create-project block8/phpci testphpci --keep-vcs --no-dev`
-* Step 2: `./testphpci/console phpci:install`
+* Go to your `www` directory, usually `/var/www`.
+* Download composer `curl -sS https://getcomposer.org/installer | php`
+* Get the project: `./composer.phar create-project block8/phpci phpci --keep-vcs --no-dev`
+* Fix any missing composer dependencies with `cd phpci`, `./composer.phar install` and then `./composer.phar update`
+* Install the project: `./console phpci:install`
 * Add a virtual host to your web server, pointing to the directory "public" where you cloned PHPCI into.
 * You'll need to set up rewrite rules to point all non-existent requests to PHPCI.
 
 ###Apache Example (require mod_rewrite installed):
 
+`.htaccess` file inside the `public` directory of your PHPCI installation.
 ```sh
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteBase /path/to/phpci/public
+  RewriteBase /
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.php [L]
