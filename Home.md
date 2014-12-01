@@ -38,6 +38,7 @@
 * [Package Build](/Block8/PHPCI/wiki/Package-Build-Plugin) - `package_build`
 * [PDepend](/Block8/PHPCI/wiki/PDepend-Plugin) - `pdepend`
 * [PostgreSQL](/Block8/PHPCI/wiki/PostgreSQL-Plugin) - `pgsql`
+* [Phar](/Block8/PHPCI/wiki/Phar-Plugin) - `phar`
 * [Phing](/Block8/PHPCI/wiki/Phing-Plugin) - `phing`
 * [PHP Code Sniffer](/Block8/PHPCI/wiki/PHP-Code-Sniffer-Plugin) - `php_code_sniffer`
 * [PHP Copy/Paste Detector](/Block8/PHPCI/wiki/PHP-Copy-Paste-Detector-Plugin) - `php_cpd`
