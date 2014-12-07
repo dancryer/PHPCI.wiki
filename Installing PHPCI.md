@@ -103,7 +103,8 @@ If you only want to run one build at a time or want your builds to run immediate
 nohup php daemonise phpci:daemonise > daemon.log &
 ```
 
-Output will be streamed into the `daemon.log` file.
+Output will be streamed into the `daemon.log` file. You may encounter errors with composer (specifically related to the `$COMPOSER_HOME` environment variable) when running the above as root, so it may be necessary to run it as a normal user.
+
 
 ##Add Composer
 
