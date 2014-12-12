@@ -1,5 +1,3 @@
-### Contents:
-
 #### Getting Started
 * [Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)
     * [Vanilla OSX Mavericks Server Installation Guide](/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
