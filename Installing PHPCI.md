@@ -5,7 +5,7 @@
 * Git (http://git-scm.com/downloads)
 * A MySQL server to connect to (doesn't have to be on the same server.)
 * PHPCI needs to be able to run `exec()` and `shell_exec()`, so make sure these functions are not disabled
-* PHP must have OpenSSL support available and enabled as well as have the mcrypt extension installed.
+* PHP must have OpenSSL support available and enabled.
 
 ##Mac Installation Guides
 - Vanilla Mac Mavericks Server [Installation Guide](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
