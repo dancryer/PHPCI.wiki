@@ -13,6 +13,6 @@ Where something can be one of the following:
 * **BRANCH_URI** - The URL to the branch
 * **PROJECT** - The ID of the project
 * **BUILD** - The build number
-* **PROJECT_TITLEv - The name of the project
+* **PROJECT_TITLE** - The name of the project
 * **BUILD_PATH** - The path to the build
 * **BUILD_URI** - The URL to the build in PHPCI
