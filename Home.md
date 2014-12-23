@@ -48,6 +48,7 @@
 * [PHP Spec](/Block8/PHPCI/wiki/PHP-Spec-Plugin) - `php_spec`
 * [PHP Unit](/Block8/PHPCI/wiki/PHP-Unit-Plugin) - `php_unit`
 * [Shell](/Block8/PHPCI/wiki/Shell-Plugin) - `shell`
+* [Slack](/Block8/PHPCI/wiki/Slack-Notify-Plugin) - `slack_notify`
 * [XMPP](/Block8/PHPCI/wiki/XMPP-notifications-plugin) - `xmpp`
 
 #### 3rd Party and custom plugins
