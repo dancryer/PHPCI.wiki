@@ -13,7 +13,7 @@ This plugin joins a [Slack](https://www.slack.com/) room and sends a user-define
 Configuration example: 
 ```yaml
 slack_notify:
-    webhook_urk: "https://hooks.slack.com/services/R212T827A/G983UY31U/aIp0yuW9u0iTqwAMOEwTg"
+    webhook_url: "https://hooks.slack.com/services/R212T827A/G983UY31U/aIp0yuW9u0iTqwAMOEwTg"
     room: "#phpci"
     username: "PHPCI"
     icon: ":ghost:"
