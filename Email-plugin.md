@@ -12,7 +12,7 @@ Sends a build status email.
 ### Configuration Example
 See [Adding PHPCI Support to Your Projects](https://www.phptesting.org/wiki/Adding-PHPCI-Support-to-Your-Projects) for more options.
 
-Send an email to the committer if their build fails:
+Send an email to the committer as well as one@exameple.com if a build fails:
 ```yml
 failure:
     email:
