@@ -10,7 +10,7 @@ Sends a build status email.
 **Note:** _This plugin will only work if you configured email settings during installation or configured them later in Admin Options > Settings > Email Settings_
 
 ### Configuration Example
-See [[Adding-PHPCI-Support-to-Your-Projects]] for more options.
+See [Adding PHPCI Support to Your Projects](https://www.phptesting.org/wiki/Adding-PHPCI-Support-to-Your-Projects) for more options.
 
 Send an email to the committer if their build fails:
 ```yml
