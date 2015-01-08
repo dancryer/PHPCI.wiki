@@ -5,6 +5,7 @@ Sends a build status email.
 * **committer** - Whether or not to send the email to the committer that prompted this build.
 * **addresses** - A list of addresses to send to.
 * **default_mailto_address** - A default address to send to.
+* **cc** - A list of addresses that will receive a copy of every emails sent.
 
 
 **Note:** _This plugin will only work if you configured email settings during installation or configured them later in Admin Options > Settings > Email Settings_
