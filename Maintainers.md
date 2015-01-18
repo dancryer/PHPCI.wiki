@@ -14,6 +14,7 @@ The current team of maintainers are as follows:
 * Mike (@mikebronner)
 * James (@jfi)
 * Tobias (@tvbeek)
+* Marco (@mavimo)
 
 ## Guidelines for Maintainers
 
