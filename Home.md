@@ -49,6 +49,7 @@
 * [PHP Unit](/Block8/PHPCI/wiki/PHP-Unit-Plugin) - `php_unit`
 * [Shell](/Block8/PHPCI/wiki/Shell-Plugin) - `shell`
 * [Slack](/Block8/PHPCI/wiki/Slack-Notify-Plugin) - `slack_notify`
+* [Technical Debt](/Block8/PHPCI/wiki/Technical-Debt-Plugin) - `technical_debt`
 * [XMPP](/Block8/PHPCI/wiki/XMPP-notifications-plugin) - `xmpp`
 
 #### 3rd Party and custom plugins
