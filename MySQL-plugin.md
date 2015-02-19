@@ -17,3 +17,13 @@ complete:
     mysql:
         - "DROP DATABASE my_app_test;"
 ```
+
+Import SQL from file:
+```yaml
+setup:
+    mysql:
+        import-from-file:                   # This key name doesn´t matter
+            import:
+                database: "foo"             # Database name
+                file: "/path/dump.sql"      # Relative path in build folder
+```
