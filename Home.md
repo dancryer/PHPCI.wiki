@@ -1,7 +1,12 @@
 #### Getting Started
-* [Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)
-    * [Vanilla OSX Mavericks Server Installation Guide](/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
-* [Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)
+* **[Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)**
+    * [Adding a Virtual Host](https://github.com/Block8/PHPCI/wiki/Add-a-Virtual-Host)
+    * [Run Builds Using a Daemon](/Block8/PHPCI/wiki/Run-Builds-Using-a-Daemon)
+    * [Run Builds Using Cron](/Block8/PHPCI/wiki/Run-Builds-Using-Cron)
+    * **Platform Specific Guides:**
+        * [Installing PHPCI on Mac OSX Mavericks](https://github.com/Block8/PHPCI/wiki/Vanilla-Mac-Mavericks-Server-Installation-Guide)
+        * [Installing PHPCI on Mac OSX Yosemite](https://github.com/Block8/PHPCI/wiki/Vanilla-Installation-on-OS-X-10.10-Yosemite-with-OS-X-Server-4)
+* **[Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)**
 * [Setting up Logging](/Block8/PHPCI/wiki/Logging)
 * [Updating PHPCI](https://github.com/Block8/PHPCI/wiki/Updating-PHPCI)
 
