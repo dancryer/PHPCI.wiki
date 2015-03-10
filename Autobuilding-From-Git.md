@@ -12,10 +12,18 @@ PROJECT_ID=1
 PHPCI_URL="http://my.server.com/PHPCI/"
 
 trigger_hook() {
+        NEWREV=$2
         BRANCH=$(git rev-parse --symbolic --abbrev-ref $3)
+        COMMITTER=$(git log -1 $NEWREV --pretty=format:%ce)
+        MESSAGE=$(git log -1 $NEWREV --pretty=format:%s)
 
         echo "Sending webhook"
-        curl "$PHPCI_URL/webhook/git/$PROJECT_ID?branch=$BRANCH&commit=$2"
+        curl \
+	        --data-urlencode branch="$BRANCH" \
+	        --data-urlencode commit="$NEWREV" \
+	        --data-urlencode committer="$COMMITTER" \
+	        --data-urlencode message="$LESSAGE" \
+	        "$PHPCI_URL/webhook/git/$PROJECT_ID"
 }
 
 if [ -n "$1" -a -n "$2" -a -n "$3" ]; then
