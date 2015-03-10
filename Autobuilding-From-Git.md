@@ -22,7 +22,7 @@ trigger_hook() {
 	        --data-urlencode branch="$BRANCH" \
 	        --data-urlencode commit="$NEWREV" \
 	        --data-urlencode committer="$COMMITTER" \
-	        --data-urlencode message="$LESSAGE" \
+	        --data-urlencode message="$MESSAGE" \
 	        "$PHPCI_URL/webhook/git/$PROJECT_ID"
 }
 
