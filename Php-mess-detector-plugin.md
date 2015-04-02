@@ -11,7 +11,8 @@ Runs PHP Mess Detector against your build. Records some key metrics, and also re
 
 ### Example
 ```yml
-php_mess_detector:
+test:
+  php_mess_detector:
     rules: 
         - "codesize"
         - "unusedcode" 
