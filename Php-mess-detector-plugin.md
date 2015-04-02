@@ -1,16 +1,15 @@
 Runs PHP Mess Detector against your build. Records some key metrics, and also reports errors and warnings.
 
-### Configuration Options:
+## Configuration
+### Options
+* **allowed_warnings** [int, optional] - The warning limit for a successful build.
+* **suffixes** [array, optional] - An array of file extensions to check.
+* **ignore** [array, optional] - An array of files/paths to ignore, defaults to the build_settings ignore list.
+* **path** [string, optional] - Directory in which PHPMD should run.
+* **rules** [array, optional] - Array of rulesets that PHPMD should use when checking your build or a string containing at least one slash, will be treated as path to PHPMD ruleset.
 
-* **allowed_warnings** - Optional - The warning limit for a successful build.
-* **suffixes** - Optional - An array of file extensions to check.
-* **ignore** - Optional - An array of files/paths to ignore, defaults to the build_settings ignore list.
-* **path** - Optional - Directory in which PHPMD should run.
-* **rules** - Optional - Array of rulesets that PHPMD should use when checking your build or a string containing at least one slash, will be treated as path to PHPMD ruleset.
 
-
-### Example config:
-
+### Example
 ```yml
 php_mess_detector:
     rules: 
