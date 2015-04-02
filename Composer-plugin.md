@@ -1,7 +1,7 @@
 Allows you to run Composer within your build, to install dependencies prior to testing. Best run as a "setup" stage plugin.
 
-## Configuration Options:
-
+## Configuration
+### Options
 * **directory** [optional] - Directory within which you want Composer to run (default: build root) 
 * **action** [optional - Action you wish Composer to run (default: 'install')
 * **prefer_dist** [optional - true|false whether Composer should run with the `--prefer-dist` flag (default: false)
