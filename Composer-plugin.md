@@ -4,7 +4,7 @@ Allows you to run Composer within your build, to install dependencies prior to t
 
 * **directory** [optional] - Directory within which you want Composer to run (default: build root) 
 * **action** [optional - Action you wish Composer to run (default: 'install')
-* **prefer_dist** [optional - true/false whether Composer should run with the `--prefer-dist` flag (default: false)
+* **prefer_dist** [optional - true|false whether Composer should run with the `--prefer-dist` flag (default: false)
 
 ### Example
 ```yml
