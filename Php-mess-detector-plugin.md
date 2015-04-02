@@ -13,10 +13,13 @@ Runs PHP Mess Detector against your build. Records some key metrics, and also re
 ```yml
 test:
   php_mess_detector:
-    rules: 
+    rules:
+      - "cleancode"
+      - "controversial"
       - "codesize"
-      - "unusedcode" 
+      - "design"
       - "naming"
+      - "unusedcode"
       - "somedir/customruleset.xml"
     allow_failures: true
     zero_config: true # do not make build as failed if something was detected
