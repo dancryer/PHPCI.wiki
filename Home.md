@@ -51,7 +51,7 @@
 * [PHP Mess Detector](/Block8/PHPCI/wiki/PHP-Mess-Detector-Plugin) - `php_mess_detector`
 * [PHP Parallel Lint](/Block8/PHPCI/wiki/PHP-Parallel-Lint-Plugin) - `php_parallel_lint`
 * [PHP Spec](/Block8/PHPCI/wiki/PHP-Spec-Plugin) - `php_spec`
-* [PHP Unit](/Block8/PHPCI/wiki/PHP-Unit-Plugin) - `php_unit`
+* [PHP Unit](/Block8/PHPCI/wiki/PhpUnit-Plugin) - `php_unit`
 * [Shell](/Block8/PHPCI/wiki/Shell-Plugin) - `shell`
 * [Slack](/Block8/PHPCI/wiki/Slack-Notify-Plugin) - `slack_notify`
 * [Technical Debt](/Block8/PHPCI/wiki/Technical-Debt-Plugin) - `technical_debt`
