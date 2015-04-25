@@ -19,6 +19,7 @@ server {
                 fastcgi_buffers 256 4k;
                 include         fastcgi_params;
                 fastcgi_param   SCRIPT_FILENAME $document_root/index.php;
+                fastcgi_param   SCRIPT_NAME index.php;
         }
 }
 ```
