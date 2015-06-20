@@ -15,5 +15,5 @@ nohup php ./daemonise phpci:daemonise >/dev/null 2>&1  &
 If you need to debug what's going on with your builds, you can also run the daemon directly using the following command, which will output the daemon's log directly to your terminal:
 
 ```sh
-php ./console phpci:daemon
+php daemonise phpci:daemonise
 ```
