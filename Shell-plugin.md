@@ -30,7 +30,7 @@ setup:
 setup:
    shell:
        - "cd /www"
-       - "chmod u+x %buildpath%/bin/console"
+       - "chmod u+x %BUILD_PATH%/bin/console"
        - "%BUILD_PATH%/bin/console build"
 ```
 
