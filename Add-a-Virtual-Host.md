@@ -38,6 +38,22 @@ For Apache, you can use a standard virtual host, as long as your server supports
 </IfModule>
 ```
 
+### Installing in Vagrant
+- Edit virtual host in apache2.
+```
+<VirtualHost *:80>
+    ServerAdmin user@domain.com
+    DocumentRoot /var/www/phpci/public
+    ServerName phpci.vagrant
+    ServerAlias phpci.vagrant
+    ErrorLog ${APACHE_LOG_DIR}/phpci-error_log
+    CustomLog ${APACHE_LOG_DIR}/phpci-access_log combined
+</VirtualHost>
+```
+
+- In Mac OS X add in /etc/hosts
+127.0.0.1   phpci.vagrant
+
 ## Other Servers
 
 ### Lighttpd Example (lighttpd >= `1.4.24`):
