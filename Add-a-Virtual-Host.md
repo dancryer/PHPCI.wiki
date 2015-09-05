@@ -52,8 +52,9 @@ For Apache, you can use a standard virtual host, as long as your server supports
 ```
 
 - In Mac OS X add in /etc/hosts
+```
 127.0.0.1   phpci.vagrant
-
+```
 ## Other Servers
 
 ### Lighttpd Example (lighttpd >= `1.4.24`):
