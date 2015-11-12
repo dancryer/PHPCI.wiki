@@ -9,6 +9,7 @@ This plugin joins a [Slack](https://www.slack.com/) room and sends a user-define
 | `username`  | No | The name to send the message as. Default - PHPCI |
 | `icon`      | No | The URL to the user icon or an emoji such as :ghost:. Default - The value configured on Slack's WebHook setup |
 | `message`   | No | The message to send to the room. Default - `<%PROJECT_URI%|%PROJECT_TITLE%> - <%BUILD_URI%|Build #%BUILD%> has finished for commit <%COMMIT_URI%|%SHORT_COMMIT% (%COMMIT_EMAIL%)> on branch <%BRANCH_URI%|%BRANCH%>` |
+| `show_status` | No | Whether or not to append the build status as an attachment in slack. Default - true
 
 Configuration example: 
 ```yaml
@@ -18,4 +19,5 @@ slack_notify:
     username: "PHPCI"
     icon: ":ghost:"
     message: "%PROJECT_TITLE% - build %BUILD% completed"
+    show_status: true
 ```
