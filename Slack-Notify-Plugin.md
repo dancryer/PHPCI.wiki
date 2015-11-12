@@ -39,7 +39,7 @@ success:
 Send a message every time the build runs:
 
 ```yaml
-success:
+completed:
     slack_notify:
         webhook_url: "https://hooks.slack.com/services/R212T827A/G983UY31U/aIp0yuW9u0iTqwAMOEwTg"
         room: "#phpci"
