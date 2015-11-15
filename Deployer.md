@@ -1,4 +1,4 @@
-Triggers a deployment to run via Deployer[http://phpdeployment.org]
+Triggers a deployment to run via Deployer(http://phpdeployment.org)
 
 ### Configuration Options:
 
