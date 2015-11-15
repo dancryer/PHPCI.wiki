@@ -31,6 +31,7 @@
 * [Codeception](/Block8/PHPCI/wiki/Codeception-Plugin) - `codeception`
 * [Composer](/Block8/PHPCI/wiki/Composer-Plugin) - `composer`
 * [Copy Build](/Block8/PHPCI/wiki/Copy-Build-Plugin) - `copy_build`
+* [Deployer](/Block8/PHPCI/wiki/Deployer) - `deployer`
 * [Email](/Block8/PHPCI/wiki/Email-Plugin) - `email`
 * [Env](/Block8/PHPCI/wiki/Env-Plugin) - `env`
 * [Grunt](/Block8/PHPCI/wiki/Grunt-Plugin) - `grunt`
