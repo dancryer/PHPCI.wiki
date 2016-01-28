@@ -12,5 +12,5 @@ success:
     deployer:
         webhook_url: "https://deployer.example.com/deploy/QZaF1bMIUqbMFTmKDmgytUuykRN0cjCgW9SooTnwkIGETAYhDTTYoR8C431t"
         reason: "PHPCI Build #%BUILD% - %COMMIT_MESSAGE%"
-        upload_only: true
+        update_only: true
 ```
