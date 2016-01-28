@@ -1,14 +1,12 @@
 Triggers a deployment of the project to run via [Deployer](http://phpdeployment.org)
 
 **Configuration Options:**
+### Options
+* **webhook_url** [required, string] - The URL to your Deployer WebHook 
+* **reason** [optional, string] - Your deployment message. Default - PHPCI Build #%BUILD% - %COMMIT_MESSAGE%
+* **update_only** [optional, bool, true|false] - Whether the deployment should only be run if the currently deployed branches matches the one being built. Default - true
 
-| Field | Required? | Description |
-|-------|-----------|-------------|
-| `webhook_url` | Yes | The URL to your Deployer WebHook |
-| `reason`      | No | Your deployment message. Default - PHPCI Build #%BUILD% - %COMMIT_MESSAGE% |
-| `update_only` | No | Whether the deployment should only be run if the currently deployed branches matches the one being build. Default - true
-
-Send a message if the build fails:
+### Example
 ```yaml
 success:
     deployer:
