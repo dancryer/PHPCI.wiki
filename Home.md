@@ -9,6 +9,7 @@
 * **[Adding PHPCI Support to Your Projects](/Block8/PHPCI/wiki/Adding-PHPCI-Support-to-Your-Projects)**
 * [Setting up Logging](/Block8/PHPCI/wiki/Logging)
 * [Updating PHPCI](https://github.com/Block8/PHPCI/wiki/Updating-PHPCI)
+* [Configuring PHPCI](https://github.com/Block8/PHPCI/wiki/Configuring-PHPCI)
 
 #### Using PHPCI
 * Automatically building commits pushed to
