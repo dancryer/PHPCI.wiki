@@ -1,6 +1,7 @@
 #### Getting Started
 * **[Installing PHPCI](/Block8/PHPCI/wiki/Installing-PHPCI)**
     * [Adding a Virtual Host](https://github.com/Block8/PHPCI/wiki/Add-a-Virtual-Host)
+    * [Run Builds Using a Worker](https://github.com/Block8/PHPCI/wiki/Run-Builds-Using-a-Worker)
     * [Run Builds Using a Daemon](/Block8/PHPCI/wiki/Run-Builds-Using-a-Daemon)
     * [Run Builds Using Cron](/Block8/PHPCI/wiki/Run-Builds-Using-Cron)
     * **Platform Specific Guides:**
