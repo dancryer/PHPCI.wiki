@@ -3,6 +3,6 @@ Updating PHPCI to the latest release, or even dev-master updates is something th
 1. Go to your PHPCI root folder in a Terminal.
 2. Pull the latest code. On Linux and Mac this would look like this: `git pull`
 3. Update the PHPCI database: `./console phpci:update`
-4. Update the composer and its packages: `composer self-update && composer update`
+4. Update the composer and its packages: `composer self-update && composer install`
 5. Return to the PHPCI admin screens and check your desired plugins are still installed correctly.
 7. Run a build to make sure everything is working as expected.
