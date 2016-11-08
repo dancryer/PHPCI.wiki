@@ -2,7 +2,7 @@ If you would like your builds to run automatically whenever there is a commit or
 
 1. Log into PHPCI.
 2. Click on your Gitlab project.
-3. Copy the web hook link specified on the left.
+3. Copy the web hook link specified on the right.
 4. Log into Gitlab and go to your repo.
 5. Click the "settings" tab in the top right corner of the page.
 6. Click on "Web Hooks".
