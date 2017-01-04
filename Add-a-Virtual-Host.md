@@ -47,7 +47,7 @@ For Apache, you can use a standard virtual host, as long as your server supports
     ServerName phpci.vagrant
     ServerAlias phpci.vagrant
 
-    <Directory /var/www/phpci/public/>
+    <Directory /var/www/phpci/public >
         Options Indexes FollowSymLinks
         AllowOverride All
         Require all granted
