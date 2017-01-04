@@ -30,6 +30,13 @@ Once you've set up PHPCI to add your jobs to a beanstalkd queue, you need to sta
 Using your preferred text editor, create a file named `phpci.conf` under `/etc/supervisor/conf.d`. In it, enter the following config:
 
 ```
+[supervisord]
+logfile = /tmp/supervisord.log
+logfile_maxbytes = 50MB
+logfile_backups = 10
+loglevel = info
+pidfile = /tmp/supervisord.pid
+
 [program:phpci]
 command=/path/to/phpci/latest/console phpci:worker
 process_name=%(program_name)s_%(process_num)02d
