@@ -14,7 +14,7 @@
 * Download Composer if you haven't already: `curl -sS https://getcomposer.org/installer | php`
 * Download PHPCI: `./composer.phar create-project block8/phpci phpci --keep-vcs --no-dev`
 * Go to the newly created PHPCI directory, and install Composer dependencies: `cd phpci && ../composer.phar install`
-* Run the PHPCI installer: `./console phpci:install`
+* Run the PHPCI installer: `php ./console phpci:install`
 * [Add a virtual host to your web server](/Block8/PHPCI/wiki/Add-a-Virtual-Host), pointing to the `public` directory within your new PHPCI directory. You'll need to set up rewrite rules to point all non-existent requests to PHPCI.
 * [Set up the PHPCI Worker](https://github.com/Block8/PHPCI/wiki/Run-Builds-Using-a-Worker), or you can run builds using the [PHPCI daemon](/Block8/PHPCI/wiki/Run-Builds-Using-a-Daemon) or [a cron-job](/Block8/PHPCI/wiki/Run-Builds-Using-Cron) to run PHPCI builds.
 
