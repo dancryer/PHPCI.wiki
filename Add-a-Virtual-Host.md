@@ -50,6 +50,7 @@ For Apache, you can use a standard virtual host, as long as your server supports
     <Directory /var/www/phpci/public >
         Options Indexes FollowSymLinks
         AllowOverride All
+        # comment the following line if meet 500 server error
         Require all granted
     </Directory>
     ErrorLog ${APACHE_LOG_DIR}/phpci-error_log
