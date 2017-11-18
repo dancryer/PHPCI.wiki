@@ -51,9 +51,3 @@ fi
 
 2. Change the file to be executable: `chmod a+x post-receive`
 3. Push changes to the repository
-
-### Optional rebuild parameter
-It is possible to send an optional `rebuild` parameter to the webhook, enabling someone to mark their commit as a rebuild and override the check whether a build of that commit has already been made. To do this, add the following line to `curl`:
-```
---data-urlencode rebuild=true \
-```
